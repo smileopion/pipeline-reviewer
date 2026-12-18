@@ -168,7 +168,9 @@ def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -
         raw = texts.get(STAGE_INPUT_KEY[stage])
         if stage == "performance":
             metrics = _normalize_metrics(raw)
-            if not metrics or float(metrics.get("plays") or 0) <= 0:
+            engagement = sum(float(metrics.get(k) or 0) for k in
+                             ("likes", "comments", "favorites", "shares", "danmaku"))
+            if not metrics or engagement <= 0:
                 missing.append(stage)
                 reports[stage] = {
                     "available": False,

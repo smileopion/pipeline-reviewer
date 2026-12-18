@@ -1,11 +1,35 @@
 {
   "version": "1.0.0",
-  "updated_at": null,
+  "updated_at": "2026-12-18T12:12:15+08:00",
   "description": "从每日公开对标样本中实时归纳的视频审核标准：高表现样本的共性做法（do_more）与低量样本的失分点（avoid），按写手 / 图片生成者 / 成片维度沉淀。样本积累后再经受控自更新固化到 references/s-tier-conditions.md。",
   "dimensions": {
-    "script": {"owner": "写手", "do_more": [], "avoid": []},
-    "image": {"owner": "图片生成者", "do_more": [], "avoid": []},
-    "video": {"owner": "成片剪辑", "do_more": [], "avoid": []},
-    "performance": {"owner": "数据复盘", "do_more": [], "avoid": []}
+    "script": {
+      "owner": "写手",
+      "do_more": [
+        "点赞已过万但未到十万，可延续选题与表达节奏，冲击十万赞 S+ 档。",
+        "点赞与互动率均达标，保持选题与表达节奏。"
+      ],
+      "avoid": [
+        "点赞未过千赞（当前 603），未达真人视频通过门槛，需优化开场钩子与点赞引导。",
+        "点赞已过千但未过万，可强化完播与互动话题，冲击万赞 S 档。",
+        "互动率 0.44% 低于 懂车帝目标 4%，结尾与话题引导偏弱。",
+        "点赞未过千赞（当前 55），未达真人视频通过门槛，需优化开场钩子与点赞引导。"
+      ]
+    },
+    "image": {
+      "owner": "图片生成者",
+      "do_more": [],
+      "avoid": []
+    },
+    "video": {
+      "owner": "成片剪辑",
+      "do_more": [],
+      "avoid": []
+    },
+    "performance": {
+      "owner": "数据复盘",
+      "do_more": [],
+      "avoid": []
+    }
   }
 }

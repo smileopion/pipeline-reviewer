@@ -57,11 +57,29 @@ def engagement_rate(metrics: dict) -> float | None:
 
 def score_performance(metrics: dict, rubric: dict, category: str) -> dict:
     likes = float(metrics.get("likes") or 0)
-    rate = engagement_rate(metrics)
+    interactions = sum(float(metrics.get(k) or 0) for k in INTERACTION_KEYS)
+    plays = float(metrics.get("plays") or 0)
     weights = rubric["score_weights"]
     bands = rubric["categories"].get(category, rubric["categories"]["unknown"])["tiers"]
 
-    if rate is None:
+    # No play number but visible likes/comments: the platform hides plays (e.g.
+    # Douyin). Tier by the likes band only; engagement rate stays uncomputed.
+    if plays <= 0:
+        if likes > 0 or interactions > 0:
+            likes_band = _band(likes, bands)
+            return {
+                "data_complete": "partial",
+                "engagement_rate": None,
+                "likes": likes,
+                "likes_score": likes_band["score"],
+                "engagement_score": 0,
+                "composite": likes_band["score"],
+                "likes_band": likes_band["label"],
+                "engagement_band": None,
+                "tier": likes_band["id"],
+                "tier_label": likes_band["label"],
+                "band_note": "播放量平台未公开，按点赞档位定档，互动率未核算。",
+            }
         return {
             "data_complete": False,
             "engagement_rate": None,
@@ -71,9 +89,10 @@ def score_performance(metrics: dict, rubric: dict, category: str) -> dict:
             "composite": 0.0,
             "likes_band": None,
             "engagement_band": None,
-            "band_note": "后台播放数据缺失或为 0，未核算互动率。",
+            "band_note": "后台播放与互动数据均缺失，未核算表现档位。",
         }
 
+    rate = engagement_rate(metrics)
     likes_band = _band(likes, bands)
     engagement_band = _band(rate, rubric["engagement_bands"])
     composite = round(
@@ -119,7 +138,7 @@ def review(metrics: dict, platform: str, guard_verdict: str = "pass",
     blockers: list[str] = []
     suggestions: list[str] = []
 
-    if not perf["data_complete"]:
+    if perf["data_complete"] is False:
         blockers.append("后台播放/互动数据缺失，无法核算表现档位；请补全后台数据后再审。")
         composite = 0.0
         tier, tier_label = "C", category_meta["tiers"][-1]["label"]
@@ -130,7 +149,7 @@ def review(metrics: dict, platform: str, guard_verdict: str = "pass",
         verdict = _verdict_for(tier, rubric)
 
         target = meta["engagement_target"]
-        if perf["engagement_rate"] < target:
+        if perf["engagement_rate"] is not None and perf["engagement_rate"] < target:
             blockers.append(f"互动率 {perf['engagement_rate']}% 低于 {meta['label']}目标 {target}%，结尾与话题引导偏弱。")
 
         # Category-specific likes floor: AI 百赞 A; 真人/混合 千赞 A.
@@ -148,7 +167,7 @@ def review(metrics: dict, platform: str, guard_verdict: str = "pass",
             suggestions.append("点赞已过百但未过千，可强化完播与互动话题，冲击千赞 S 档。")
         elif category_key == "ai" and perf["likes"] < 10000:
             suggestions.append("点赞已过千但未到万，可延续选题与表达节奏，冲击万赞 S+ 档。")
-        if perf["engagement_rate"] >= target and perf["likes"] >= floor:
+        if perf["engagement_rate"] is not None and perf["engagement_rate"] >= target and perf["likes"] >= floor:
             suggestions.append("点赞与互动率均达标，保持选题与表达节奏。")
 
         if category_key == "unknown":

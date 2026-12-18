@@ -1,25 +1,179 @@
 {
   "version": "1.0.0",
-  "updated_at": null,
+  "updated_at": "2026-12-18T12:11:06+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
     "term": "热梗 / 话题 / 形式名称",
     "type": "meme 热梗 | format 热门形式 | topic 选题方向 | tag 话题标签",
-    "platforms": ["douyin", "kuaishou", "dongchedi", "bilibili"],
+    "platforms": [
+      "douyin",
+      "kuaishou",
+      "dongchedi",
+      "bilibili"
+    ],
     "note": "如何落到脚本或封面；不照搬违规表达",
     "first_seen": "ISO 时间",
     "strength": "high | medium | low",
     "stale": false
   },
   "global": {
-    "memes": [],
-    "topics": []
+    "memes": [
+      {
+        "term": "金句话术绑定车型",
+        "type": "meme",
+        "platforms": [],
+        "note": "用情绪金句与车绑定，引导艾特与转发；金句不得夸大或承诺疗效。",
+        "first_seen": "2026-12-18T12:11:06+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "反问式标题",
+        "type": "meme",
+        "platforms": [],
+        "note": "标题先抛认知反差或疑问，再在视频里给结论；不使用未验证的定性词。",
+        "first_seen": "2026-12-18T12:11:06+08:00",
+        "strength": "high",
+        "stale": false
+      }
+    ],
+    "topics": [
+      {
+        "term": "冬季电车用车",
+        "type": "topic",
+        "platforms": [],
+        "note": "续航骤降、暖风、充电节奏等过冬痛点，适合实操步骤型内容。",
+        "first_seen": "2026-12-18T12:11:06+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "智驾辅助实测",
+        "type": "topic",
+        "platforms": [],
+        "note": "真实道路场景验证智驾能力，强调实拍工况与条件透明。",
+        "first_seen": "2026-12-18T12:11:06+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "多车横评对比",
+        "type": "topic",
+        "platforms": [],
+        "note": "同价位多车同场比拼，给明确排名与适用人群。",
+        "first_seen": "2026-12-18T12:11:06+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "长途自驾挑战",
+        "type": "topic",
+        "platforms": [],
+        "note": "明确时间、里程、路线，过程突发状况留人。",
+        "first_seen": "2026-12-18T12:11:06+08:00",
+        "strength": "medium",
+        "stale": false
+      }
+    ]
   },
   "platforms": {
-    "douyin": {"memes": [], "formats": [], "topics": []},
-    "kuaishou": {"memes": [], "formats": [], "topics": []},
-    "dongchedi": {"memes": [], "formats": [], "topics": []},
-    "bilibili": {"memes": [], "formats": [], "topics": []}
+    "douyin": {
+      "memes": [],
+      "formats": [
+        {
+          "term": "章节分段长测",
+          "type": "format",
+          "platforms": [],
+          "note": "长视频用章节标题与连续悬念维持完播。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AIGC 合拍剧情",
+          "type": "format",
+          "platforms": [],
+          "note": "AI 合成剧情混剪，须保留 AI 生成标识，不冒充真人实拍。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
+      "topics": [
+        {
+          "term": "万元车下赛道",
+          "type": "topic",
+          "platforms": [],
+          "note": "低价车与赛道场景的反差选题。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "机车情感向",
+          "type": "topic",
+          "platforms": [],
+          "note": "摩托车型配情绪金句，面向骑行爱好者。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ]
+    },
+    "kuaishou": {
+      "memes": [],
+      "formats": [],
+      "topics": []
+    },
+    "dongchedi": {
+      "memes": [],
+      "formats": [
+        {
+          "term": "官方实测工况透明",
+          "type": "format",
+          "platforms": [],
+          "note": "实测需写明道路、温度、空调等工况，避免被质疑一眼假。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "high",
+          "stale": false
+        }
+      ],
+      "topics": [
+        {
+          "term": "新车上市实测",
+          "type": "topic",
+          "platforms": [],
+          "note": "新车配置与上手体验，收藏向内容。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "高速NOA对比",
+          "type": "topic",
+          "platforms": [],
+          "note": "多车型辅助驾驶同场对决，结论可追溯。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ]
+    },
+    "bilibili": {
+      "memes": [],
+      "formats": [
+        {
+          "term": "一线记录纪录片",
+          "type": "format",
+          "platforms": [],
+          "note": "长记录配团队署名，信息密度高，三连收藏导向。",
+          "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
+      "topics": []
+    }
   }
 }

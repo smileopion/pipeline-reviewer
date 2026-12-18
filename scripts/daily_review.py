@@ -89,11 +89,13 @@ def _load_standards() -> dict:
             return json.loads(STANDARDS_PATH.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             pass
-    return {"updated_at": None, "dimensions": {
-        "script": {"owner": "写手", "do_more": [], "avoid": []},
-        "image": {"owner": "图片生成者", "do_more": [], "avoid": []},
-        "video": {"owner": "成片剪辑", "do_more": [], "avoid": []},
-        "performance": {"owner": "数据复盘", "do_more": [], "avoid": []}}}
+    return {"version": "1.0.0", "updated_at": None,
+            "description": "从每日公开对标样本中实时归纳的视频审核标准：高表现样本的共性做法（do_more）与低量样本的失分点（avoid），按写手 / 图片生成者 / 成片维度沉淀。样本积累后再经受控自更新固化到 references/s-tier-conditions.md。",
+            "dimensions": {
+                "script": {"owner": "写手", "do_more": [], "avoid": []},
+                "image": {"owner": "图片生成者", "do_more": [], "avoid": []},
+                "video": {"owner": "成片剪辑", "do_more": [], "avoid": []},
+                "performance": {"owner": "数据复盘", "do_more": [], "avoid": []}}}
 
 
 def _save_standards(standards: dict) -> None:
@@ -120,7 +122,7 @@ def _map_gap_to_owner(blocker: str) -> str:
     text = blocker
     if any(k in text for k in ("封面", "配图", "标题", "画面主体", "构图", "配色")):
         return "image_generator"
-    if any(k in text for k in ("剪辑", "节奏", "镜头衔接", "机位", "成片")):
+    if any(k in text for k in ("剪辑", "镜头衔接", "机位", "成片", "节奏控制")):
         return "editor"
     # 钩子、选题、台词、互动引导等默认回到写手
     return "writer"
@@ -134,37 +136,14 @@ def evaluate_sample(sample: dict) -> dict:
 
     report = performance_engine.review(metrics, platform, "pass", category, notes)
 
-    # Optional full-chain observations when the agent collected script/image/video notes.
-    chain = None
-    texts = {}
-    for key in ("script", "image", "video"):
-        if sample.get(f"{key}_note"):
-            texts[key] = sample[f"{key}_note"]
-    if texts:
-        import pipeline_review
-        chain = pipeline_review.review_pipeline(
-            {"stages": list(texts.keys()), "category": category, "notes": notes,
-             "texts": texts}, platform)
-
+    # Benchmark samples carry rough observation notes, not deliverable scripts /
+    # covers / edits under review, so sibling content engines are not run
+    # against them; only performance-derived actions are aggregated into standards.
     buckets = _owner_buckets()
     for b in report.get("blockers", []):
         buckets[_map_gap_to_owner(b)]["blockers"].append(b)
     for s in report.get("suggestions", []):
         buckets[_map_gap_to_owner(s)]["suggestions"].append(s)
-
-    if chain:
-        for stage, stage_report in chain.get("stages", {}).items():
-            if not stage_report.get("available"):
-                continue
-            owner_key = {"script": "writer", "image": "image_generator",
-                         "video": "editor"}.get(stage)
-            if owner_key:
-                for b in stage_report.get("blockers", []):
-                    buckets[owner_key]["blockers"].append(
-                        f"【{stage_report.get('stage_label', stage)}】{b}")
-                for s in stage_report.get("suggestions", []):
-                    buckets[owner_key]["suggestions"].append(
-                        f"【{stage_report.get('stage_label', stage)}】{s}")
 
     return {
         "source": "benchmark_public",

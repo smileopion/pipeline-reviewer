@@ -138,11 +138,29 @@ class TestPerformanceEngine(unittest.TestCase):
         self.assertLess(report["composite"], 55)
 
     def test_missing_plays_marked_incomplete(self):
-        report = performance_engine.review({"likes": 200}, "generic")
+        report = performance_engine.review({}, "generic")
         self.assertFalse(report["breakdown"]["data_complete"])
         self.assertEqual(report["composite"], 0.0)
         self.assertEqual(report["verdict"], "reject")
         self.assertTrue(any("数据缺失" in b for b in report["blockers"]))
+
+    def test_hidden_plays_partial_tier_by_likes(self):
+        # Douyin hides plays; likes/comments are public. Tier by likes band only.
+        report = performance_engine.review(
+            {"likes": 12000, "comments": 600, "category": "real"}, "douyin")
+        self.assertEqual(report["breakdown"]["data_complete"], "partial")
+        self.assertIsNone(report["breakdown"]["engagement_rate"])
+        self.assertEqual(report["tier"], "S")
+        self.assertEqual(report["verdict"], "pass")
+        self.assertGreaterEqual(report["composite"], 85)
+        self.assertFalse(any("互动率" in b for b in report["blockers"]))
+
+    def test_partial_low_likes_rejected(self):
+        report = performance_engine.review(
+            {"likes": 50, "category": "real"}, "douyin")
+        self.assertEqual(report["breakdown"]["data_complete"], "partial")
+        self.assertEqual(report["tier"], "C")
+        self.assertEqual(report["verdict"], "reject")
 
     def test_guard_block_forces_reject(self):
         report = performance_engine.review(GOOD_PERF, "dongchedi", guard_verdict="block")
