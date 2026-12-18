@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "stages": ["script", "image", "video"],
+  "stage_labels": {
+    "script": "脚本",
+    "image": "封面图",
+    "video": "成片"
+  },
+  "stage_weights": {
+    "script": 0.34,
+    "image": 0.33,
+    "video": 0.33
+  },
+  "decision": {
+    "pass_min": 70,
+    "revise_min": 55,
+    "reject_below": 55
+  },
+  "tiers": [
+    {"code": "S", "low": 85, "high": 100, "label": "S 档（优质，可交付）"},
+    {"code": "A", "low": 70, "high": 84, "label": "A 档（达标，可交付）"},
+    {"code": "B", "low": 55, "high": 69, "label": "B 档（可修改后过）"},
+    {"code": "C", "low": 0, "high": 54, "label": "C 档（打回重做）"}
+  ],
+  "notes": "阶段评分完全来自三个专项审核引擎；本配置只定义全链路权重与汇总口径，不放宽专项标准。"
+}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime feedback logs and learned patterns
+assets/feedback/*.jsonl
+assets/feedback/learned-patterns.json
+
+# Self-iteration backups and logs
+assets/.iteration_backup/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
