@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "policy": {
     "network_enabled": false,
     "require_checksum": true,
@@ -9,7 +9,8 @@
   "writable_targets": [
     "references/audit-playbook.md",
     "references/feedback-loop.md",
-    "references/performance-engagement.md"
+    "references/performance-engagement.md",
+    "references/s-tier-conditions.md"
   ],
   "locked_targets": [
     "scripts/",
@@ -20,6 +21,11 @@
       "version": "1.2.0",
       "date": "2026-12-18",
       "change": "新增 AI / 真人 / 混合 / 待确认分类器；各类别独立点赞档位（AI 百赞 A，真人千赞 A、万赞 S、十万赞 S+）与独立阶段权重；链路报告携带类别与类别权重。"
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-12-18",
+      "change": "AI 档位调整为千赞 S、万赞 S+；混合门槛并入真人；新增 S 档条件归纳与写手 / 图片生成者返工分工，反馈计划标注责任方。"
     }
   ]
 }

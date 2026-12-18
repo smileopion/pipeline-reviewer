@@ -247,6 +247,11 @@ class TestCategoryClassification(unittest.TestCase):
         self.assertEqual(ai_pass["tier"], "A")
         ai_low = performance_engine.review({"plays": 3000, "likes": 99, "category": "ai"}, "generic")
         self.assertEqual(ai_low["tier"], "B")
+        ai_s = performance_engine.review({"plays": 12000, "likes": 1000, "category": "ai"}, "generic")
+        self.assertEqual(ai_s["tier"], "S")
+        ai_splus = performance_engine.review(
+            {"plays": 60000, "likes": 10000, "category": "ai"}, "generic")
+        self.assertEqual(ai_splus["tier"], "S+")
         real_pass = performance_engine.review({"plays": 12000, "likes": 1000, "category": "real"}, "generic")
         self.assertEqual(real_pass["tier"], "A")
         real_mid = performance_engine.review({"plays": 12000, "likes": 999, "category": "real"}, "generic")
@@ -256,6 +261,9 @@ class TestCategoryClassification(unittest.TestCase):
         real_splus = performance_engine.review(
             {"plays": 500000, "likes": 100000, "category": "real"}, "generic")
         self.assertEqual(real_splus["tier"], "S+")
+        mixed_pass = performance_engine.review(
+            {"plays": 12000, "likes": 1000, "category": "mixed"}, "generic")
+        self.assertEqual(mixed_pass["tier"], "A")
 
     def test_pipeline_carries_category(self):
         payload = {
@@ -322,6 +330,7 @@ class TestFeedbackAndSelfUpdateCLI(unittest.TestCase):
         data = json.loads(proc.stdout)
         self.assertEqual(data["round"], 2)
         self.assertTrue(any(i["action"] == "cut" for i in data["items"]))
+        self.assertTrue(all("owner" in i for i in data["items"]))
 
     def test_self_update_status_cli(self):
         proc = subprocess.run(
@@ -331,7 +340,7 @@ class TestFeedbackAndSelfUpdateCLI(unittest.TestCase):
         data = json.loads(proc.stdout)
         self.assertEqual(data["writable_targets"], sorted(
             ["references/audit-playbook.md", "references/feedback-loop.md",
-             "references/performance-engagement.md"]))
+             "references/performance-engagement.md", "references/s-tier-conditions.md"]))
         self.assertIn("../dialogue-defense-guard/", data["locked_targets"])
 
 

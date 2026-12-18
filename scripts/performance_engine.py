@@ -141,9 +141,13 @@ def review(metrics: dict, platform: str, guard_verdict: str = "pass",
         if perf["likes"] < floor:
             blockers.append(f"点赞未过{floor_label}（当前 {int(perf['likes'])}），未达{category_meta['label']}通过门槛，需优化开场钩子与点赞引导。")
         elif category_key in ("real", "mixed") and perf["likes"] < 10000:
-            suggestions.append("点赞已过千但未过万，可强化完播与互动话题，冲击万赞档。")
+            suggestions.append("点赞已过千但未过万，可强化完播与互动话题，冲击万赞 S 档。")
+        elif category_key in ("real", "mixed") and perf["likes"] < 100000:
+            suggestions.append("点赞已过万但未到十万，可延续选题与表达节奏，冲击十万赞 S+ 档。")
         elif category_key == "ai" and perf["likes"] < 1000:
-            suggestions.append("点赞已过百但未过千，可强化完播与互动话题，冲击千赞档。")
+            suggestions.append("点赞已过百但未过千，可强化完播与互动话题，冲击千赞 S 档。")
+        elif category_key == "ai" and perf["likes"] < 10000:
+            suggestions.append("点赞已过千但未到万，可延续选题与表达节奏，冲击万赞 S+ 档。")
         if perf["engagement_rate"] >= target and perf["likes"] >= floor:
             suggestions.append("点赞与互动率均达标，保持选题与表达节奏。")
 

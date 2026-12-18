@@ -50,6 +50,13 @@ ADD_WORDS = ["补充", "加上", "增加", "加入", "补一段", "补一句"]
 
 STAGE_LABEL = {"script": "脚本", "image": "封面图", "video": "成片", "performance": "平台表现"}
 
+STAGE_OWNER = {
+    "script": "写手（台词脚本 / 分镜提示词脚本）",
+    "image": "图片生成者（封面 / 配图）",
+    "video": "成片剪辑",
+    "performance": "数据复盘",
+}
+
 
 def _now() -> str:
     return datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
@@ -123,10 +130,12 @@ def build_revision_plan(feedback: str, current_round: int = 0) -> dict:
     for dim, signals in dim_hits.items():
         if signals:
             target = STAGE_LABEL.get(dim, "全链路")
-            items.append({"dim": dim, "target": target, "action": action,
-                          "signals": signals, "note": ""})
+            items.append({"dim": dim, "target": target,
+                          "owner": STAGE_OWNER.get(dim, "全链路"),
+                          "action": action, "signals": signals, "note": ""})
     if not items:
-        items.append({"dim": "video", "target": "全链路", "action": action,
+        items.append({"dim": "video", "target": "全链路",
+                      "owner": STAGE_OWNER["video"], "action": action,
                       "signals": [], "note": "未命中已知阶段，按全链路复核。"})
 
     return {

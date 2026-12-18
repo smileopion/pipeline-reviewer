@@ -39,6 +39,7 @@ WRITABLE = {
     "references/audit-playbook.md",
     "references/feedback-loop.md",
     "references/performance-engagement.md",
+    "references/s-tier-conditions.md",
 }
 LOCKED_GLOBS = ("scripts/", "../dialogue-defense-guard/")
 
