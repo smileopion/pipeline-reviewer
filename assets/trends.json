@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T19:21:08+08:00",
+  "updated_at": "2026-12-18T20:23:54+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -88,6 +88,15 @@
         "platforms": [],
         "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
         "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "只借表达节奏：冲突前置+悬念收尾，不照搬夸张或敏感表述",
+        "type": "meme",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -828,6 +837,33 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "跨品类可借鉴：偶遇对视纯爱情绪",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "跨品类可借鉴：双人对吃/对唱协作形式",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "跨品类可借鉴：历史人物与社会议题纪实",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1764,6 +1800,60 @@
         ],
         "note": "假设提问逐层推演",
         "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "历史人物命运解说（生平节点+争议事件+立场落点）",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "社会议题跟拍纪实（问题提问+人物自述+落点追问）",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "美食量级挑战（双人对吃+悬念提问+计数推进）",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "短剧高光混剪（强冲突前置+反转堆叠+悬念收尾）",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视鬼畜二创（名人素材+特效反差+梗点堆叠）",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音综现场合唱（双人对唱+舞台呈现+情绪递进）",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -2718,6 +2808,60 @@
         "first_seen": "2026-12-18T19:21:08+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "开场现场/对局中景直入，跟随动作或视线切换镜头",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "章节要点分段标注，旁白配音节奏紧凑",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双人同框中景+碗筷/部位特写交替，生活化自然光",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "纪实手持跟拍，人物近景访谈与生活空镜交替留白",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "鬼畜/混剪按节拍卡点，反差笑点与反转节点快切",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞台全景开场，副歌镜头推近双人近景交替",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -2921,6 +3065,15 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "精选网格卡片流（标题+作者+可见点赞）",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -3823,6 +3976,51 @@
           "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "影视智斗剧情解说（规则讲解+过程推演+结局揭晓）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "直播回放搞笑剧情演绎",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "暗恋纯爱相遇剧情（偶遇对视+情绪铺垫）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "新游宣传引流（世界观+角色展示+预约引导）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "电竞对局教学连载（对局复盘+操作讲解+连载分集）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -4037,6 +4235,24 @@
           "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "开场双人同框中景，慢镜头特写配合情绪BGM",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "技能操作特写与战局小地图交替，击杀节点卡点",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ]
     },
@@ -4057,6 +4273,15 @@
           "note": "实测需写明道路、温度、空调等工况，避免被质疑一眼假。",
           "first_seen": "2026-12-18T12:11:06+08:00",
           "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "节目合集卡片流（合集分期+播放量）",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
           "stale": false
         }
       ],
@@ -4170,9 +4395,46 @@
           "first_seen": "2026-12-18T13:37:49+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "自驾旅行纪实（路线场景+驾乘体验+感受落点）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "拆解品质评测（结构拆解+用料细节+结论判断）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
-      "visual_language": []
+      "visual_language": [
+        {
+          "term": "路途风景全景+车内第一视角交替，自然光随行记录",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "拆解部位特写与整体镜头交替，细节镜头配讲解",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ]
     },
     "bilibili": {
       "memes": [
@@ -4409,6 +4671,15 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综合热门卡片（标题+UP主+播放+弹幕，点赞未公开）",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -5038,6 +5309,33 @@
           "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "时政观点评论（警示钩子+资料佐证+立场判断）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "角色曲二创MV（角色人设+原创旋律+画面卡点）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "生活搞笑纪实（现场意外+即时吐槽+反应镜头）",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -5344,6 +5642,24 @@
           ],
           "note": "",
           "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "开场资料画面直入，地图与新闻画面交替，标题警示语前置",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "角色立绘随节拍切镜，副歌画面推进",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
         }
