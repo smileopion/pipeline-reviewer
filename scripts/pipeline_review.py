@@ -2,28 +2,29 @@
 """
 Pipeline-reviewer orchestrator.
 
-Reuses the three sibling specialist reviewers as stage engines and aggregates
-their per-stage reports into one full-link report:
+Reuses the sibling specialist reviewers for content stages and the built-in
+performance engine for real-platform data, then aggregates one full-link report:
 
     script (script-reviewer) -> image (image-reviewer) -> video (video-reviewer)
+    -> performance (performance_engine, 账号后台真实数据)
 
 The orchestrator performs no pixel/audio analysis and invents no dimension
-scores; every stage score comes from the corresponding specialist engine. The
-orchestrator only decides routing scope, weighting, verdict precedence and
-cross-stage consolidation.
+scores; content stage scores come from the sibling engines, performance scores
+from the built-in engine. The orchestrator only decides routing scope,
+weighting, verdict precedence and cross-stage consolidation.
 
-Design rules
-- Stage engines are located by relative path to sibling skills; a missing
-  engine is reported as unavailable rather than crashing the pipeline.
+Decision rule (data-first)
+- When the performance stage has valid data, the overall tier / verdict follows
+  the performance report; content six-dimension scores stay as diagnostics.
+- When performance data is missing, fall back to weighted content aggregation.
 - Verdict precedence: reject > revise > pass. A blocked guard verdict forces
   reject on the whole pipeline.
-- Composite score is a weighted average over available stages; weights come
-  from assets/pipeline_config.json.
 - Missing stages are listed under `missing` and excluded from weighting.
 
 Usage:
     python pipeline_review.py --platform douyin --stage chain \
-        --script "..." --image "封面观察记录：..." --video "成片观察记录：..."
+        --script "..." --image "封面观察记录：..." --video "成片观察记录：..." \
+        --performance '{"plays": 12000, "likes": 1350, "comments": 120, "favorites": 90, "shares": 40, "danmaku": 18}'
     python pipeline_review.py --payload review_payload.json --platform generic
 """
 
@@ -37,13 +38,14 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "assets" / "pipeline_config.json"
 
 STAGE_ENGINE = {
-    "script": {"skill": "script-reviewer", "module": "review_engine"},
-    "image": {"skill": "image-reviewer", "module": "image_review_engine"},
-    "video": {"skill": "video-reviewer", "module": "video_review_engine"},
+    "script": {"kind": "sibling", "skill": "script-reviewer", "module": "review_engine"},
+    "image": {"kind": "sibling", "skill": "image-reviewer", "module": "image_review_engine"},
+    "video": {"kind": "sibling", "skill": "video-reviewer", "module": "video_review_engine"},
+    "performance": {"kind": "builtin", "module": "performance_engine"},
 }
 
-STAGE_LABEL = {"script": "脚本", "image": "封面图", "video": "成片"}
-STAGE_INPUT_KEY = {"script": "script", "image": "image", "video": "video"}
+STAGE_LABEL = {"script": "脚本", "image": "封面图", "video": "成片", "performance": "平台表现"}
+STAGE_INPUT_KEY = {"script": "script", "image": "image", "video": "video", "performance": "performance"}
 
 TIERS = [
     ("S", 85, 100, "S 档（优质，可交付）"),
@@ -61,12 +63,21 @@ def _load_config() -> dict:
             return json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             pass
-    return {"stage_weights": {"script": 0.34, "image": 0.33, "video": 0.33}}
+    return {"stage_weights": {"script": 0.25, "image": 0.20, "video": 0.20, "performance": 0.35}}
 
 
 def _load_engine(stage: str):
-    """Import a sibling reviewer engine module by file path."""
+    """Import a sibling engine by path, or the built-in performance engine."""
     spec_info = STAGE_ENGINE[stage]
+    if spec_info["kind"] == "builtin":
+        spec = importlib.util.spec_from_file_location(
+            f"pipeline_{stage}_engine", ROOT / "scripts" / f"{spec_info['module']}.py")
+        if spec is None or spec.loader is None:
+            return None
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module
+
     engine_path = (ROOT.parent / spec_info["skill"] / "scripts"
                    / f"{spec_info['module']}.py")
     if not engine_path.exists():
@@ -90,11 +101,21 @@ def _tier_for(score: float) -> tuple[str, str]:
 def _worst_verdict(verdicts: list[str]) -> str:
     if not verdicts:
         return "unknown"
-    worst = max(verdicts, key=lambda v: VERDICT_RANK.get(v, 0))
-    return worst
+    return max(verdicts, key=lambda v: VERDICT_RANK.get(v, 0))
 
 
-def review_stage(stage: str, text: str, platform: str, guard_verdict: str) -> dict:
+def _normalize_metrics(raw) -> dict:
+    if isinstance(raw, dict):
+        return raw
+    if isinstance(raw, str) and raw.strip():
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError:
+            return {}
+    return {}
+
+
+def review_stage(stage: str, payload: str | dict, platform: str, guard_verdict: str) -> dict:
     engine = _load_engine(stage)
     if engine is None:
         return {
@@ -103,7 +124,10 @@ def review_stage(stage: str, text: str, platform: str, guard_verdict: str) -> di
             "stage_label": STAGE_LABEL[stage],
             "note": f"{STAGE_LABEL[stage]}阶段审核技能未安装，无法评分。",
         }
-    report = engine.review(text, platform, guard_verdict)
+    if stage == "performance":
+        report = engine.review(_normalize_metrics(payload), platform, guard_verdict)
+    else:
+        report = engine.review(str(payload or ""), platform, guard_verdict)
     report["available"] = True
     report["stage"] = stage
     report["stage_label"] = STAGE_LABEL[stage]
@@ -112,9 +136,9 @@ def review_stage(stage: str, text: str, platform: str, guard_verdict: str) -> di
 
 def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -> dict:
     config = _load_config()
-    default_weights = {"script": 0.34, "image": 0.33, "video": 0.33}
+    default_weights = {"script": 0.25, "image": 0.20, "video": 0.20, "performance": 0.35}
     weights = config.get("stage_weights", default_weights)
-    stages = payload.get("stages") or ["script", "image", "video"]
+    stages = payload.get("stages") or ["script", "image", "video", "performance"]
     texts = payload.get("texts", {})
 
     reports: dict[str, dict] = {}
@@ -127,17 +151,31 @@ def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -
     for stage in stages:
         if stage not in STAGE_ENGINE:
             continue
-        text = (texts.get(STAGE_INPUT_KEY[stage]) or "").strip()
-        if not text:
-            missing.append(stage)
-            reports[stage] = {
-                "available": False,
-                "stage": stage,
-                "stage_label": STAGE_LABEL[stage],
-                "note": f"未提供{STAGE_LABEL[stage]}观察记录，该阶段未评分。",
-            }
-            continue
-        report = review_stage(stage, text, platform, guard_verdict)
+        raw = texts.get(STAGE_INPUT_KEY[stage])
+        if stage == "performance":
+            metrics = _normalize_metrics(raw)
+            if not metrics or float(metrics.get("plays") or 0) <= 0:
+                missing.append(stage)
+                reports[stage] = {
+                    "available": False,
+                    "stage": stage,
+                    "stage_label": STAGE_LABEL[stage],
+                    "note": "未提供有效的后台表现数据（播放/点赞/互动），该阶段未评分。",
+                }
+                continue
+        else:
+            raw = (raw or "").strip()
+            if not raw:
+                missing.append(stage)
+                reports[stage] = {
+                    "available": False,
+                    "stage": stage,
+                    "stage_label": STAGE_LABEL[stage],
+                    "note": f"未提供{STAGE_LABEL[stage]}观察记录，该阶段未评分。",
+                }
+                continue
+
+        report = review_stage(stage, raw, platform, guard_verdict)
         reports[stage] = report
         if not report.get("available"):
             missing.append(stage)
@@ -147,17 +185,23 @@ def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -
         available_weights.append(float(weights.get(stage, 1 / len(stages))))
         platform_label = report.get("platform_label", platform_label)
 
-    if available_scores:
+    perf = reports.get("performance")
+    perf_authoritative = bool(perf and perf.get("available"))
+
+    if perf_authoritative:
+        composite = float(perf.get("composite", 0))
+        tier, tier_label = perf.get("tier"), perf.get("tier_label")
+        verdict = perf.get("verdict", _worst_verdict(verdicts))
+    elif available_scores:
         total_w = sum(available_weights) or 1.0
         composite = round(
-            sum(s * w for s, w in zip(available_scores, available_weights)) / total_w,
-            1,
-        )
+            sum(s * w for s, w in zip(available_scores, available_weights)) / total_w, 1)
+        tier, tier_label = _tier_for(composite)
+        verdict = _worst_verdict(verdicts)
     else:
         composite = 0.0
-
-    tier, tier_label = _tier_for(composite)
-    verdict = _worst_verdict(verdicts)
+        tier, tier_label = _tier_for(composite)
+        verdict = _worst_verdict(verdicts)
 
     if guard_verdict == "block":
         verdict = "reject"
@@ -188,10 +232,11 @@ def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -
         "tier": tier,
         "tier_label": tier_label,
         "verdict": verdict,
+        "data_first": perf_authoritative,
         "blockers": blockers,
         "suggestions": suggestions,
         "guard_verdict": guard_verdict,
-        "disclaimer": "全链路结论由三个专项审核引擎阶段评分加权汇总，为合规与优化参考，不替代人工最终判断。",
+        "disclaimer": "全链路结论由专项审核引擎与真实后台数据汇总；有有效表现数据时以数据档位为准，内容六维分为诊断建议。结果为合规与优化参考，不替代人工最终判断。",
     }
 
 
@@ -199,10 +244,11 @@ def _parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Pipeline full-link reviewer")
     parser.add_argument("--platform", default="generic")
     parser.add_argument("--stage", default="chain",
-                        choices=["script", "image", "video", "chain"])
+                        choices=["script", "image", "video", "performance", "chain"])
     parser.add_argument("--script", default="")
     parser.add_argument("--image", default="")
     parser.add_argument("--video", default="")
+    parser.add_argument("--performance", default="", help="JSON metrics object")
     parser.add_argument("--payload", help="JSON payload file with texts/stages")
     parser.add_argument("--guard-verdict", default="pass",
                         choices=["pass", "review", "block"])
@@ -214,10 +260,14 @@ def main() -> int:
     if args.payload:
         payload = json.loads(Path(args.payload).read_text(encoding="utf-8"))
     else:
-        stages = ["script", "image", "video"] if args.stage == "chain" else [args.stage]
+        stages = (["script", "image", "video", "performance"]
+                  if args.stage == "chain" else [args.stage])
         payload = {
             "stages": stages,
-            "texts": {"script": args.script, "image": args.image, "video": args.video},
+            "texts": {
+                "script": args.script, "image": args.image, "video": args.video,
+                "performance": args.performance,
+            },
         }
     result = review_pipeline(payload, args.platform, args.guard_verdict)
     print(json.dumps(result, ensure_ascii=False, indent=2))

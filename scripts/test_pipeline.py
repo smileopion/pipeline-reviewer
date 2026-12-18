@@ -3,9 +3,12 @@
 White-box + black-box tests for the pipeline-reviewer orchestrator.
 
 Covers:
-- deterministic stage routing (script / image / video / chain / unknown)
-- three-stage orchestration, weighting, verdict precedence and missing-stage
+- deterministic stage routing (script / image / video / performance / chain / unknown)
+- content-stage orchestration, weighting, verdict precedence and missing-stage
   exclusion
+- built-in performance engine: engagement rate, composite, tier mapping and
+  missing-data handling
+- data-first aggregation: valid performance data drives the overall verdict
 - guard verdict forcing reject on block
 - guard chain CLI (pass / block / review)
 - feedback loop plan CLI
@@ -27,6 +30,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 
 import pipeline_review  # noqa: E402
 import route_stage  # noqa: E402
+import performance_engine  # noqa: E402
 
 
 GOOD_SCRIPT = (
@@ -41,6 +45,18 @@ GOOD_VIDEO = (
     "成片观察记录：开场直接点题，镜头依次给到外观、滤芯细节和安装位置；"
     "机位变化有逻辑，动作衔接顺畅，人物表达自然，节奏紧凑，画面无字幕堆砌与水印。"
 )
+GOOD_PERF = {
+    "plays": 12000, "likes": 1350, "comments": 120,
+    "favorites": 90, "shares": 40, "danmaku": 18,
+}
+MID_PERF = {
+    "plays": 8000, "likes": 250, "comments": 60,
+    "favorites": 30, "shares": 10, "danmaku": 5,
+}
+LOW_PERF = {
+    "plays": 5000, "likes": 30, "comments": 8,
+    "favorites": 4, "shares": 2, "danmaku": 1,
+}
 
 
 class TestRouterWhitebox(unittest.TestCase):
@@ -59,10 +75,16 @@ class TestRouterWhitebox(unittest.TestCase):
         self.assertEqual(result["intent"], "video")
         self.assertEqual(result["pipeline"], ["video"])
 
+    def test_performance_intent(self):
+        result = route_stage.classify("看下账号后台的点赞和播放互动数据。")
+        self.assertEqual(result["intent"], "performance")
+        self.assertEqual(result["pipeline"], ["performance"])
+
     def test_chain_intent(self):
-        result = route_stage.classify("全链路审核：先看脚本，再看封面，最后看成片。")
+        result = route_stage.classify("全链路审核：先看脚本，再看封面，最后看成片和后台数据。")
         self.assertEqual(result["intent"], "chain")
-        self.assertEqual(result["pipeline"], ["script", "image", "video"])
+        self.assertEqual(result["pipeline"],
+                         ["script", "image", "video", "performance"])
 
     def test_unknown_fallback(self):
         result = route_stage.classify("你好")
@@ -73,6 +95,39 @@ class TestRouterWhitebox(unittest.TestCase):
         result = route_stage.classify("脚本和成片都看一下")
         self.assertIn("script", result["signals"])
         self.assertIn("video", result["signals"])
+
+
+class TestPerformanceEngine(unittest.TestCase):
+    def test_high_performance_tier_s(self):
+        report = performance_engine.review(GOOD_PERF, "douyin")
+        self.assertTrue(report["breakdown"]["data_complete"])
+        self.assertEqual(report["tier"], "S")
+        self.assertEqual(report["verdict"], "pass")
+        self.assertGreaterEqual(report["composite"], 85)
+
+    def test_mid_performance_tier_a(self):
+        report = performance_engine.review(MID_PERF, "kuaishou")
+        self.assertEqual(report["platform_label"], "快手")
+        self.assertEqual(report["tier"], "A")
+        self.assertGreaterEqual(report["composite"], 70)
+
+    def test_low_performance_tier_c(self):
+        report = performance_engine.review(LOW_PERF, "bilibili")
+        self.assertEqual(report["tier"], "C")
+        self.assertEqual(report["verdict"], "reject")
+        self.assertLess(report["composite"], 55)
+
+    def test_missing_plays_marked_incomplete(self):
+        report = performance_engine.review({"likes": 200}, "generic")
+        self.assertFalse(report["breakdown"]["data_complete"])
+        self.assertEqual(report["composite"], 0.0)
+        self.assertEqual(report["verdict"], "reject")
+        self.assertTrue(any("数据缺失" in b for b in report["blockers"]))
+
+    def test_guard_block_forces_reject(self):
+        report = performance_engine.review(GOOD_PERF, "dongchedi", guard_verdict="block")
+        self.assertEqual(report["verdict"], "reject")
+        self.assertTrue(any("拦截" in b for b in report["blockers"]))
 
 
 class TestOrchestratorWhitebox(unittest.TestCase):
@@ -103,6 +158,29 @@ class TestOrchestratorWhitebox(unittest.TestCase):
         self.assertTrue(report["stages"]["script"]["available"])
         self.assertTrue(report["stages"]["video"]["available"])
 
+    def test_performance_authoritative_when_present(self):
+        payload = {
+            "stages": ["script", "image", "video", "performance"],
+            "texts": {"script": GOOD_SCRIPT, "image": GOOD_IMAGE,
+                      "video": GOOD_VIDEO, "performance": GOOD_PERF},
+        }
+        report = pipeline_review.review_pipeline(payload, "dongchedi")
+        self.assertTrue(report["data_first"])
+        self.assertTrue(report["stages"]["performance"]["available"])
+        self.assertEqual(report["tier"], "S")
+        self.assertEqual(report["composite"], report["stages"]["performance"]["composite"])
+
+    def test_missing_performance_falls_back_to_content(self):
+        payload = {
+            "stages": ["script", "image", "video", "performance"],
+            "texts": {"script": GOOD_SCRIPT, "image": GOOD_IMAGE, "video": GOOD_VIDEO},
+        }
+        report = pipeline_review.review_pipeline(payload, "generic")
+        self.assertFalse(report["data_first"])
+        self.assertEqual(report["missing"], ["performance"])
+        self.assertTrue(report["stages"]["script"]["available"])
+        self.assertIsInstance(report["composite"], float)
+
     def test_guard_block_forces_reject(self):
         payload = {
             "stages": ["script"],
@@ -114,8 +192,9 @@ class TestOrchestratorWhitebox(unittest.TestCase):
 
     def test_aggregated_suggestions_carry_stage_prefix(self):
         payload = {
-            "stages": ["script", "image", "video"],
-            "texts": {"script": GOOD_SCRIPT, "image": GOOD_IMAGE, "video": GOOD_VIDEO},
+            "stages": ["script", "image", "video", "performance"],
+            "texts": {"script": GOOD_SCRIPT, "image": GOOD_IMAGE, "video": GOOD_VIDEO,
+                      "performance": MID_PERF},
         }
         report = pipeline_review.review_pipeline(payload, "dongchedi")
         for item in report["blockers"] + report["suggestions"]:
@@ -158,12 +237,12 @@ class TestFeedbackAndSelfUpdateCLI(unittest.TestCase):
     def test_router_chain_cli(self):
         proc = subprocess.run(
             [sys.executable, str(SCRIPT_DIR / "route_stage.py"),
-             "--text", "脚本、封面、成片一条龙审一遍"],
+             "--text", "脚本、封面、成片、后台数据一条龙审一遍"],
             capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(proc.returncode, 0)
         data = json.loads(proc.stdout)
         self.assertEqual(data["intent"], "chain")
-        self.assertEqual(len(data["pipeline"]), 3)
+        self.assertEqual(len(data["pipeline"]), 4)
 
     def test_feedback_plan_cli(self):
         proc = subprocess.run(
@@ -182,7 +261,8 @@ class TestFeedbackAndSelfUpdateCLI(unittest.TestCase):
         self.assertEqual(proc.returncode, 0)
         data = json.loads(proc.stdout)
         self.assertEqual(data["writable_targets"], sorted(
-            ["references/audit-playbook.md", "references/feedback-loop.md"]))
+            ["references/audit-playbook.md", "references/feedback-loop.md",
+             "references/performance-engagement.md"]))
         self.assertIn("../dialogue-defense-guard/", data["locked_targets"])
 
 

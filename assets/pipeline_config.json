@@ -1,16 +1,19 @@
 {
-  "version": "1.0.0",
-  "stages": ["script", "image", "video"],
+  "version": "1.1.0",
+  "stages": ["script", "image", "video", "performance"],
   "stage_labels": {
     "script": "脚本",
     "image": "封面图",
-    "video": "成片"
+    "video": "成片",
+    "performance": "平台表现"
   },
   "stage_weights": {
-    "script": 0.34,
-    "image": 0.33,
-    "video": 0.33
+    "script": 0.25,
+    "image": 0.20,
+    "video": 0.20,
+    "performance": 0.35
   },
+  "data_first": true,
   "decision": {
     "pass_min": 70,
     "revise_min": 55,
@@ -22,5 +25,5 @@
     {"code": "B", "low": 55, "high": 69, "label": "B 档（可修改后过）"},
     {"code": "C", "low": 0, "high": 54, "label": "C 档（打回重做）"}
   ],
-  "notes": "阶段评分完全来自三个专项审核引擎；本配置只定义全链路权重与汇总口径，不放宽专项标准。"
+  "notes": "有有效后台表现数据时，整体档位与结论以 performance 阶段真实数据为准；内容三阶段六维分仅作诊断建议。缺失表现数据时回退到内容阶段加权汇总。阶段评分来自对应引擎，本配置只定义链路权重与汇总口径，不放宽专项标准。"
 }

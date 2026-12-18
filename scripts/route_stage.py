@@ -32,19 +32,24 @@ KEYWORDS = {
     "video": [
         "成片", "视频", "剪辑", "正片", "样片", "播片", "播一条", "片花", "影像",
     ],
+    "performance": [
+        "数据", "点赞", "播放", "后台", "账号表现", "作品表现", "互动数据", "涨粉", "完播",
+        "评论数", "收藏数", "转发", "三连", "弹幕", "流量表现",
+    ],
 }
 
 CHAIN_CUES = [
     "全链路", "整条", "一条龙", "全套", "脚本封面成片", "先", "再", "最后", "整套",
 ]
 
-PRIORITY = ["chain", "video", "image", "script"]
+PRIORITY = ["chain", "video", "image", "performance", "script"]
 
 PIPELINES = {
     "script": ["script"],
     "image": ["image"],
     "video": ["video"],
-    "chain": ["script", "image", "video"],
+    "performance": ["performance"],
+    "chain": ["script", "image", "video", "performance"],
     "unknown": [],
 }
 

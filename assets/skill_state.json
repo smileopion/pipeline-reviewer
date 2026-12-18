@@ -8,7 +8,8 @@
   },
   "writable_targets": [
     "references/audit-playbook.md",
-    "references/feedback-loop.md"
+    "references/feedback-loop.md",
+    "references/performance-engagement.md"
   ],
   "locked_targets": [
     "scripts/",

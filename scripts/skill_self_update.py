@@ -38,6 +38,7 @@ TEST_FILE = SKILL_DIR / "scripts" / "test_pipeline.py"
 WRITABLE = {
     "references/audit-playbook.md",
     "references/feedback-loop.md",
+    "references/performance-engagement.md",
 }
 LOCKED_GLOBS = ("scripts/", "../dialogue-defense-guard/")
 

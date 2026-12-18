@@ -34,11 +34,12 @@ FEEDBACK_DIR = ROOT / "assets" / "feedback"
 LOG_PATH = FEEDBACK_DIR / "feedback-log.jsonl"
 PATTERNS_PATH = FEEDBACK_DIR / "learned-patterns.json"
 
-DIMS = ("script", "image", "video", "structure", "compliance")
+DIMS = ("script", "image", "video", "performance", "structure", "compliance")
 DIM_SIGNALS = {
     "script": ["脚本", "台词", "口播", "文案", "旁白", "稿子", "解说词"],
     "image": ["封面", "配图", "图片", "标题", "画面", "海报", "标注图"],
     "video": ["成片", "剪辑", "节奏", "镜头", "正片", "样片", "播片"],
+    "performance": ["数据", "点赞", "播放", "互动", "评论", "收藏", "转发", "弹幕", "后台", "涨粉", "完播"],
     "structure": ["结构", "逻辑", "顺序", "层次", "段落", "条理"],
     "compliance": ["合规", "敏感", "夸大", "承诺", "用词", "风险"],
 }
@@ -47,7 +48,7 @@ PRAISE_WORDS = ["不错", "很好", "保留", "喜欢", "亮点", "出彩", "到
 CUT_WORDS = ["删掉", "去掉", "不要", "删除", "砍掉", "删了"]
 ADD_WORDS = ["补充", "加上", "增加", "加入", "补一段", "补一句"]
 
-STAGE_LABEL = {"script": "脚本", "image": "封面图", "video": "成片"}
+STAGE_LABEL = {"script": "脚本", "image": "封面图", "video": "成片", "performance": "平台表现"}
 
 
 def _now() -> str:
