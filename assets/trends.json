@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T12:31:28+08:00",
+  "updated_at": "2026-12-18T12:49:28+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -106,8 +106,8 @@
         "term": "小米汽车",
         "type": "topic",
         "platforms": [],
-        "note": "本轮公开样本高频选题标签",
-        "first_seen": "2026-12-18T12:31:28+08:00",
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -169,8 +169,8 @@
         "term": "比亚迪",
         "type": "topic",
         "platforms": [],
-        "note": "本轮公开样本高频选题标签",
-        "first_seen": "2026-12-18T12:31:28+08:00",
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -180,6 +180,123 @@
         "platforms": [],
         "note": "本轮公开样本高频选题标签",
         "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "智驾",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "奥迪",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "宝马",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "理想",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "辅助驾驶",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "问界",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "二手车",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "SUV",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "闪充",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "懂车帝实测",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "小米SU7",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "雅阁",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "川哥爱玩车",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮详情页公开样本高频选题/品牌车型标签",
+        "first_seen": "2026-12-18T12:49:28+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -314,6 +431,96 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "智驾",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "奥迪",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "宝马",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "理想",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "比亚迪",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "辅助驾驶",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "问界",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "二手车",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "SUV",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "闪充",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:49:28+08:00",
           "strength": "medium",
           "stale": false
         }
