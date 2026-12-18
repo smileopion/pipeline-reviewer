@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-19T01:30:29+08:00",
+  "updated_at": "2026-12-19T02:25:43+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -244,6 +244,33 @@
         "platforms": [],
         "note": "多对象并排对比，段落切换卡点；只借对照结构。",
         "first_seen": "2026-12-19T01:30:29+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "合集连载分集留钩",
+        "type": "format",
+        "platforms": [],
+        "note": "同选题分集连载，结尾留反转/悬念钩子，本批次高表现样本多为合集第N集；只借连载节奏，不照搬具体剧情。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "情绪歌单串烧",
+        "type": "format",
+        "platforms": [],
+        "note": "BGM 情绪堆叠+歌词字幕同步，段落靠音乐情绪推进；跨品类只借结构。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "逐句拆解回应",
+        "type": "format",
+        "platforms": [],
+        "note": "对一首作品/一个观点逐句逐段回应，反应近景+要点字幕，分段推进。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1326,6 +1353,69 @@
         "platforms": [],
         "note": "车内外观第一视角沉浸看车与配置讲解。",
         "first_seen": "2026-12-19T01:30:29+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI 漫剧/AI 短剧连载",
+        "type": "topic",
+        "platforms": [],
+        "note": "AI 角色演绎情感冲突，分集连载；AI 生成需在作者声明处标注。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "情绪音乐合集/歌单",
+        "type": "topic",
+        "platforms": [],
+        "note": "emo 歌单、甜系歌单、音乐串烧，靠情绪共鸣带动收藏转发。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "游戏氪金挑战与皮肤盘点",
+        "type": "topic",
+        "platforms": [],
+        "note": "抽卡/氪金挑战、典藏皮肤盘点排行，高光卡点。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视结局二创补全",
+        "type": "topic",
+        "platforms": [],
+        "note": "对影视/动漫名场面做反差结局或补全剧情，二创切片。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "古典名著评书式解读",
+        "type": "topic",
+        "platforms": [],
+        "note": "章节回目分段，评书式口播+人物关系梳理画面。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "二手车选购避坑",
+        "type": "topic",
+        "platforms": [],
+        "note": "车商/平台/个人出售渠道对比、二手车型预算与合同避坑。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "车型对照与车主长测",
+        "type": "topic",
+        "platforms": [],
+        "note": "同价位车型对照、长里程车主体验、沉浸式试车。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -3229,6 +3319,69 @@
         "first_seen": "2026-12-19T01:30:29+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "短剧合集连载型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "情感/冲突角色对话推进，分集留钩，正反打衔接。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "音乐情绪合集型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "曲目切片+氛围画面，歌词字幕同步，BGM 情绪堆叠。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "音乐逐句拆解型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "口播+作品片段对应，反应近景，要点字幕强调，逐句分段。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视动漫二创型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "角色切片+补全/改写剧情，名场面卡点，情绪特写集中。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏对局实况型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "对局切片+第一视角操作跟拍，高光卡点，反应近景穿插。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "知识干货讲解型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "口播观点分段，标题要点字幕，案例画面穿插，节奏稳。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "用车看车讲解型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "车内外环绕+第一视角配置讲解，车型对照画面穿插，要点字幕分段。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
       }
     ],
     "visual_language": [
@@ -4866,6 +5019,60 @@
         "first_seen": "2026-12-19T01:30:29+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "AI 角色对话正反打",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "角色对话正反打衔接，情绪近景突出神态，场景轻切。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "歌词字幕同步切片",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "曲目切片配歌词字幕，段落随 BGM 情绪切换画面。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "评书口播章节分段",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "口播+章节要点字幕，人物关系梳理画面穿插，金句强调。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "对局高光卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "操作高光卡点剪辑，要点字幕分段，反应近景穿插。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "名场面反差卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "角色切片按叙事线剪辑，反差名场面卡点，情绪特写集中。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "口播+案例画面穿插",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "讲解口播为主，案例/对照画面穿插，要点字幕分段。",
+        "first_seen": "2026-12-19T02:25:43+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -4987,6 +5194,15 @@
           "note": "",
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "合集连载分集留钩",
+          "type": "format",
+          "platforms": [],
+          "note": "高表现样本多为合集第N集，结尾留钩。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
           "stale": false
         }
       ],
@@ -5339,6 +5555,33 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-19T01:30:29+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "情绪歌单合集",
+          "type": "format",
+          "platforms": [],
+          "note": "歌单/串烧/emo 歌单，收藏转发导向。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "游戏氪金挑战",
+          "type": "format",
+          "platforms": [],
+          "note": "100个648式氪金挑战、数值膨胀整活。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视结局二创",
+          "type": "format",
+          "platforms": [],
+          "note": "复联/漫威结局反差改写切片。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -5936,6 +6179,24 @@
           "note": "",
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI 短剧连载",
+          "type": "topic",
+          "platforms": [],
+          "note": "AI 漫剧情感冲突分集。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "音乐情绪合集",
+          "type": "topic",
+          "platforms": [],
+          "note": "甜系/emo/串烧歌单。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
           "stale": false
         }
       ],
@@ -6790,6 +7051,24 @@
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "短剧合集连载型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "角色对话情感推进分集。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "音乐情绪合集型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "曲目切片情绪堆叠。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -7202,6 +7481,24 @@
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "AI 角色对话正反打",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "正反打+情绪近景。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "歌词字幕同步切片",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "歌词字幕随曲切换画面。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
         }
       ]
     },
@@ -7359,6 +7656,33 @@
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "二手车避坑合集",
+          "type": "format",
+          "platforms": [],
+          "note": "分渠道/分预算合集连载。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "沉浸式试车",
+          "type": "format",
+          "platforms": [],
+          "note": "长时长第一视角沉浸体验。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "车主长测分享",
+          "type": "format",
+          "platforms": [],
+          "note": "里程车主真实体验口述。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "topics": [
@@ -7503,6 +7827,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-19T01:30:29+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "二手车选购避坑",
+          "type": "topic",
+          "platforms": [],
+          "note": "出售渠道、预算、合同避坑。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "车型对照选购",
+          "type": "topic",
+          "platforms": [],
+          "note": "同价位车型对照、年轻首车选型。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -7750,6 +8092,15 @@
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "用车看车讲解型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "配置讲解+对照画面+要点字幕。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "high",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -7876,6 +8227,15 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-19T01:30:29+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "口播+案例画面穿插",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "讲解口播+车型对照画面穿插。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -8424,6 +8784,24 @@
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "游戏/动漫 PV 二创",
+          "type": "format",
+          "platforms": [],
+          "note": "角色 PV、旅途二创投稿。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "情感叙事短剧",
+          "type": "format",
+          "platforms": [],
+          "note": "原生家庭等情感议题切片。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "topics": [
@@ -8847,6 +9225,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-19T01:30:29+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏角色二创",
+          "type": "topic",
+          "platforms": [],
+          "note": "原神/星铁/蓝色星原等角色二创。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "情感议题短剧",
+          "type": "topic",
+          "platforms": [],
+          "note": "原生家庭等情感共鸣选题。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -9636,6 +10032,15 @@
           "first_seen": "2026-12-19T01:30:29+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "影视动漫二创型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "角色切片+剧情改写。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -10194,6 +10599,15 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-19T01:30:29+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "名场面反差卡点",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "角色切片卡点，情绪特写集中。",
+          "first_seen": "2026-12-19T02:25:43+08:00",
           "strength": "medium",
           "stale": false
         }
