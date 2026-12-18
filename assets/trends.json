@@ -5,7 +5,7 @@
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
     "term": "热梗 / 话题 / 形式名称",
-    "type": "meme 热梗 | format 热门形式 | topic 选题方向 | tag 话题标签",
+    "type": "meme 热梗 | format 热门形式 | topic 选题方向 | tag 话题标签 | script_type 脚本/叙事类型 | visual_language 剪辑/镜头语言",
     "platforms": [
       "douyin",
       "kuaishou",
@@ -345,7 +345,9 @@
         "strength": "medium",
         "stale": false
       }
-    ]
+    ],
+    "script_types": [],
+    "visual_language": []
   },
   "platforms": {
     "douyin": {
@@ -596,12 +598,16 @@
           "strength": "medium",
           "stale": false
         }
-      ]
+      ],
+      "script_types": [],
+      "visual_language": []
     },
     "kuaishou": {
       "memes": [],
       "formats": [],
-      "topics": []
+      "topics": [],
+      "script_types": [],
+      "visual_language": []
     },
     "dongchedi": {
       "memes": [],
@@ -635,7 +641,9 @@
           "strength": "medium",
           "stale": false
         }
-      ]
+      ],
+      "script_types": [],
+      "visual_language": []
     },
     "bilibili": {
       "memes": [],
@@ -650,7 +658,9 @@
           "stale": false
         }
       ],
-      "topics": []
+      "topics": [],
+      "script_types": [],
+      "visual_language": []
     }
   }
 }

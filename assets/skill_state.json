@@ -1,5 +1,5 @@
 {
-  "version": "1.3.5",
+  "version": "1.3.6",
   "policy": {
     "network_enabled": false,
     "require_checksum": true,
@@ -59,6 +59,11 @@
       "version": "1.3.5",
       "date": "2026-12-18",
       "change": "详情点开样本与卡片浏览样本合并去重归集，总量 1150 条（抖音 1106、懂车帝 18、B站 26）；详情全量指标与卡片可见口径分档标注，未公开指标填 0；刷新标准与活跃趋势至 67 条。"
+    },
+    {
+      "version": "1.3.6",
+      "date": "2026-12-18",
+      "change": "采集口径跨品类放开（不限于汽车）；样本新增 script_type 脚本叙事类型与 visual_note 剪辑镜头语言观察；趋势新增 script_types/visual_language 桶并在 digest 下发；写手侧沉淀 prompt_suggestions，由高表现样本的脚本类型与镜头语言反哺分镜提示词；补镜头语言观察清单与跨品类口径手册；定时任务改为每小时一轮（平台最低间隔 1 小时，20 分钟不支持）；补回归用例至 42 例。"
     }
   ]
 }

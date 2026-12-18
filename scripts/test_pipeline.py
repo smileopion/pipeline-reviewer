@@ -452,8 +452,12 @@ class TestDailyCycle(unittest.TestCase):
         trends = {
             "global": {"memes": [{"term": "试驾整活", "type": "meme",
                                   "note": "开场前后对比"}],
-                       "topics": []},
-            "platforms": {"douyin": {"topics": [{"term": "冬季用车", "type": "topic"}]}}
+                       "topics": [],
+                       "script_types": [{"term": "反问钩子型", "type": "script_type"}],
+                       "visual_language": [{"term": "近景特写开场", "type": "visual_language"}]},
+            "platforms": {"douyin": {"topics": [{"term": "冬季用车", "type": "topic"}],
+                                     "script_types": [{"term": "清单合集型"}],
+                                     "visual_language": [{"term": "固定机位硬切"}]}}
         }
         trends_file = self.tmp / "trends_input.json"
         trends_file.write_text(json.dumps(trends, ensure_ascii=False), encoding="utf-8")
@@ -467,7 +471,43 @@ class TestDailyCycle(unittest.TestCase):
         digest = json.loads(buf.getvalue())
         terms = [e["term"] for e in digest["active_trends"]["global"]]
         self.assertIn("试驾整活", terms)
+        self.assertIn("反问钩子型", terms)
+        self.assertIn("近景特写开场", terms)
+        douyin_terms = [e["term"] for e in digest["active_trends"]["platforms"]["douyin"]]
+        self.assertIn("清单合集型", douyin_terms)
+        self.assertIn("固定机位硬切", douyin_terms)
         self.assertTrue(digest["trends_updated_at"])
+
+    def test_prompt_suggestions_seeded_from_high_tier_only(self):
+        high = {"tier": "S+", "verdict": "pass",
+                "script_type": "反问钩子型", "visual_note": "近景特写开场，固定机位硬切",
+                "owner_actions": {"writer": {"blockers": [], "suggestions": []},
+                                  "image_generator": {"blockers": [], "suggestions": []},
+                                  "editor": {"blockers": [], "suggestions": []}}}
+        low = {"tier": "C", "verdict": "reject",
+               "script_type": "清单合集型", "visual_note": "长镜头平铺",
+               "owner_actions": {"writer": {"blockers": [], "suggestions": []},
+                                 "image_generator": {"blockers": [], "suggestions": []},
+                                 "editor": {"blockers": [], "suggestions": []}}}
+        standards = daily_review._refresh_standards([high, low])
+        prompts = standards["dimensions"]["script"]["prompt_suggestions"]
+        self.assertTrue(any("反问钩子型" in s for s in prompts))
+        self.assertTrue(any("近景特写开场" in s for s in prompts))
+        self.assertFalse(any("清单合集型" in s for s in prompts))
+        self.assertFalse(any("长镜头平铺" in s for s in prompts))
+
+    def test_sample_carries_script_type_and_visual_note(self):
+        sample = {
+            "platform": "douyin", "category": "ai", "author": "同行号",
+            "title": "痛点诊断型对标",
+            "script_type": "痛点诊断型", "visual_note": "细节特写给到零件，双人对话固定机位",
+            "metrics": {"plays": 12000, "likes": 1200, "comments": 80,
+                        "favorites": 50, "shares": 20, "danmaku": 0},
+            "notes": "AI 生成，数字人口播",
+        }
+        result = daily_review.evaluate_sample(sample)
+        self.assertEqual(result["script_type"], "痛点诊断型")
+        self.assertEqual(result["visual_note"], "细节特写给到零件，双人对话固定机位")
 
 
 if __name__ == "__main__":

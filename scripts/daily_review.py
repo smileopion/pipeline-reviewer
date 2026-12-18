@@ -53,6 +53,9 @@ OWNER_IMAGE = feedback_loop.STAGE_OWNER["image"]
 OWNER_EDITOR = feedback_loop.STAGE_OWNER["video"]
 
 VALID_PLATFORMS = {"douyin", "kuaishou", "dongchedi", "bilibili"}
+GLOBAL_TREND_BUCKETS = ("memes", "topics", "script_types", "visual_language")
+PLATFORM_TREND_BUCKETS = ("memes", "formats", "topics", "script_types", "visual_language")
+TREND_TYPE_MAP = {"script_types": "script_type", "visual_language": "visual_language"}
 
 
 def _now() -> str:
@@ -67,15 +70,30 @@ def _load_json(path: str) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+def _default_trends() -> dict:
+    return {"global": {b: [] for b in GLOBAL_TREND_BUCKETS},
+            "platforms": {p: {b: [] for b in PLATFORM_TREND_BUCKETS}
+                          for p in VALID_PLATFORMS}}
+
+
 def _load_trends() -> dict:
     if TRENDS_PATH.exists():
         try:
-            return json.loads(TRENDS_PATH.read_text(encoding="utf-8"))
+            trends = json.loads(TRENDS_PATH.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
-            pass
-    return {"global": {"memes": [], "topics": []},
-            "platforms": {p: {"memes": [], "formats": [], "topics": []}
-                          for p in VALID_PLATFORMS}}
+            trends = _default_trends()
+    else:
+        trends = _default_trends()
+    # Backfill any buckets missing from an older store so refresh/digest never KeyError.
+    global_buckets = trends.setdefault("global", {})
+    for b in GLOBAL_TREND_BUCKETS:
+        global_buckets.setdefault(b, [])
+    platforms = trends.setdefault("platforms", {})
+    for p in VALID_PLATFORMS:
+        buckets = platforms.setdefault(p, {})
+        for b in PLATFORM_TREND_BUCKETS:
+            buckets.setdefault(b, [])
+    return trends
 
 
 def _save_trends(trends: dict) -> None:
@@ -92,7 +110,7 @@ def _load_standards() -> dict:
     return {"version": "1.0.0", "updated_at": None,
             "description": "从每日公开对标样本中实时归纳的视频审核标准：高表现样本的共性做法（do_more）与低量样本的失分点（avoid），按写手 / 图片生成者 / 成片维度沉淀。样本积累后再经受控自更新固化到 references/s-tier-conditions.md。",
             "dimensions": {
-                "script": {"owner": "写手", "do_more": [], "avoid": []},
+                "script": {"owner": "写手", "do_more": [], "avoid": [], "prompt_suggestions": []},
                 "image": {"owner": "图片生成者", "do_more": [], "avoid": []},
                 "video": {"owner": "成片剪辑", "do_more": [], "avoid": []},
                 "performance": {"owner": "数据复盘", "do_more": [], "avoid": []}}}
@@ -154,6 +172,8 @@ def evaluate_sample(sample: dict) -> dict:
         "platform_label": report["platform_label"],
         "category": report["category"],
         "category_label": report["category_label"],
+        "script_type": sample.get("script_type", ""),
+        "visual_note": sample.get("visual_note", ""),
         "tier": report["tier"],
         "tier_label": report["tier_label"],
         "verdict": report["verdict"],
@@ -164,6 +184,23 @@ def evaluate_sample(sample: dict) -> dict:
         "note": notes,
         "disclaimer": "样本为公开可见的他人视频数据，仅作对标参考；播放量在平台不公开时按 0 计，不臆造缺失数值。",
     }
+
+
+def _derive_prompt_suggestions(result: dict) -> list[str]:
+    """Writer-side prompt suggestions from a high-tier sample's script type
+    and observed editing / lens language. Low-tier observations are not promoted."""
+    if not (result["tier"] in ("S+", "S") and result["verdict"] != "reject"):
+        return []
+    suggestions: list[str] = []
+    script_type = (result.get("script_type") or "").strip()
+    if script_type:
+        suggestions.append(
+            f"脚本类型「{script_type}」：借鉴其开场钩子与叙事结构，套用到本选题。")
+    visual_note = (result.get("visual_note") or "").strip()
+    if visual_note:
+        suggestions.append(
+            f"镜头语言「{visual_note}」：分镜提示词对应写明景别、机位与镜头衔接。")
+    return suggestions
 
 
 def _refresh_standards(results: list[dict]) -> dict:
@@ -182,6 +219,10 @@ def _refresh_standards(results: list[dict]) -> dict:
             standards["dimensions"][dimension][suggestion_bucket] = _merge_terms(
                 standards["dimensions"][dimension].get(suggestion_bucket, []),
                 parts["suggestions"])
+        # Writer-side prompt suggestions seeded from high-tier script type / lens language.
+        standards["dimensions"]["script"]["prompt_suggestions"] = _merge_terms(
+            standards["dimensions"]["script"].get("prompt_suggestions", []),
+            _derive_prompt_suggestions(result))
     standards["updated_at"] = _now()
     _save_standards(standards)
     return standards
@@ -267,7 +308,7 @@ def _normalize_entries(raw: list, bucket: str) -> list[dict]:
             continue
         entries.append({
             "term": term,
-            "type": item.get("type", bucket.rstrip("s")),
+            "type": item.get("type", TREND_TYPE_MAP.get(bucket, bucket.rstrip("s"))),
             "platforms": item.get("platforms", []),
             "note": item.get("note", ""),
             "first_seen": item.get("first_seen") or _now(),
@@ -282,21 +323,20 @@ def cmd_refresh_trends(args: argparse.Namespace) -> int:
     trends = _load_trends()
     now = datetime.now(CST)
 
-    global_memes = _normalize_entries(payload.get("global", {}).get("memes", []), "meme")
-    global_topics = _normalize_entries(payload.get("global", {}).get("topics", []), "topic")
-    trends["global"]["memes"] = _merge(trends["global"]["memes"], global_memes)
-    trends["global"]["topics"] = _merge(trends["global"]["topics"], global_topics)
+    for bucket in GLOBAL_TREND_BUCKETS:
+        global_entries = _normalize_entries(payload.get("global", {}).get(bucket, []), bucket)
+        trends["global"][bucket] = _merge(trends["global"][bucket], global_entries)
 
     supplied_platforms = payload.get("platforms", {})
     for platform, buckets in trends["platforms"].items():
         raw = supplied_platforms.get(platform, {})
-        for bucket_key in ("memes", "formats", "topics"):
-            merged = _merge(buckets[bucket_key], _normalize_entries(raw.get(bucket_key, []), bucket_key))
-            buckets[bucket_key] = merged
+        for bucket in PLATFORM_TREND_BUCKETS:
+            merged = _merge(buckets[bucket], _normalize_entries(raw.get(bucket, []), bucket))
+            buckets[bucket] = merged
 
     # Mark entries older than stale_hours as stale.
     stale_after = now - timedelta(hours=trends.get("stale_hours", 24))
-    for group in (trends["global"]["memes"], trends["global"]["topics"]):
+    for group in trends["global"].values():
         _mark_stale(group, stale_after)
     for buckets in trends["platforms"].values():
         for group in buckets.values():
@@ -336,8 +376,8 @@ def cmd_digest(_args: argparse.Namespace) -> int:
 
     trends = _load_trends()
     active_trends = {"global": [], "platforms": {}}
-    active_trends["global"] = [e for e in trends["global"]["memes"] + trends["global"]["topics"]
-                               if not e.get("stale")]
+    active_trends["global"] = [e for group in trends["global"].values()
+                               for e in group if not e.get("stale")]
     for platform, buckets in trends["platforms"].items():
         active_trends["platforms"][platform] = [
             e for group in buckets.values() for e in group if not e.get("stale")]
