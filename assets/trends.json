@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T12:11:06+08:00",
+  "updated_at": "2026-12-18T12:31:28+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -74,6 +74,114 @@
         "first_seen": "2026-12-18T12:11:06+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "新能源汽车",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "机车",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "汽车知识",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "小米汽车",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "摩托车",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "吉利汽车",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "银河TT",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "仿赛",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "凯迪拉克",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "小米su7",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "比亚迪",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "MG07",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开样本高频选题标签",
+        "first_seen": "2026-12-18T12:31:28+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -116,6 +224,96 @@
           "platforms": [],
           "note": "摩托车型配情绪金句，面向骑行爱好者。",
           "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "新能源汽车",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "机车",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "汽车知识",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "小米汽车",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "摩托车",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "吉利汽车",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "银河TT",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "仿赛",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "凯迪拉克",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "小米su7",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T12:31:28+08:00",
           "strength": "medium",
           "stale": false
         }

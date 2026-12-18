@@ -60,7 +60,11 @@ def score_performance(metrics: dict, rubric: dict, category: str) -> dict:
     interactions = sum(float(metrics.get(k) or 0) for k in INTERACTION_KEYS)
     plays = float(metrics.get("plays") or 0)
     weights = rubric["score_weights"]
-    bands = rubric["categories"].get(category, rubric["categories"]["unknown"])["tiers"]
+    # Unknown-category samples still band by magnitude against the real-person
+    # thresholds (the neutral car-feed default); the pending-review blocker in
+    # review() keeps the classification caveat visible.
+    band_cat = category if category in rubric["categories"] and category != "unknown" else "real"
+    bands = rubric["categories"][band_cat]["tiers"]
 
     # No play number but visible likes/comments: the platform hides plays (e.g.
     # Douyin). Tier by the likes band only; engagement rate stays uncomputed.
@@ -90,6 +94,25 @@ def score_performance(metrics: dict, rubric: dict, category: str) -> dict:
             "likes_band": None,
             "engagement_band": None,
             "band_note": "后台播放与互动数据均缺失，未核算表现档位。",
+        }
+
+    # Plays public but likes hidden on the card (e.g. B站/懂车帝 list view).
+    # Tier by the plays band; other visible interactions still feed engagement.
+    if likes <= 0:
+        plays_band = _band(plays, rubric["plays_tiers"])
+        rate = engagement_rate(metrics) if interactions > 0 else None
+        return {
+            "data_complete": "partial_plays",
+            "engagement_rate": rate,
+            "likes": likes,
+            "likes_score": plays_band["score"],
+            "engagement_score": 0,
+            "composite": plays_band["score"],
+            "likes_band": plays_band["label"],
+            "engagement_band": None,
+            "tier": plays_band["id"],
+            "tier_label": plays_band["label"],
+            "band_note": "点赞未公开，按播放档位定档；互动率按可见互动项核算。",
         }
 
     rate = engagement_rate(metrics)
@@ -150,25 +173,30 @@ def review(metrics: dict, platform: str, guard_verdict: str = "pass",
 
         target = meta["engagement_target"]
         if perf["engagement_rate"] is not None and perf["engagement_rate"] < target:
-            blockers.append(f"互动率 {perf['engagement_rate']}% 低于 {meta['label']}目标 {target}%，结尾与话题引导偏弱。")
+            blockers.append("互动率低于平台目标，结尾与话题引导偏弱。")
 
-        # Category-specific likes floor: AI 百赞 A; 真人/混合 千赞 A.
-        ai_floor = 100
-        real_floor = 1000
-        floor = ai_floor if category_key == "ai" else real_floor
-        floor_label = "百赞" if category_key == "ai" else "千赞"
-        if perf["likes"] < floor:
-            blockers.append(f"点赞未过{floor_label}（当前 {int(perf['likes'])}），未达{category_meta['label']}通过门槛，需优化开场钩子与点赞引导。")
-        elif category_key in ("real", "mixed") and perf["likes"] < 10000:
-            suggestions.append("点赞已过千但未过万，可强化完播与互动话题，冲击万赞 S 档。")
-        elif category_key in ("real", "mixed") and perf["likes"] < 100000:
-            suggestions.append("点赞已过万但未到十万，可延续选题与表达节奏，冲击十万赞 S+ 档。")
-        elif category_key == "ai" and perf["likes"] < 1000:
-            suggestions.append("点赞已过百但未过千，可强化完播与互动话题，冲击千赞 S 档。")
-        elif category_key == "ai" and perf["likes"] < 10000:
-            suggestions.append("点赞已过千但未到万，可延续选题与表达节奏，冲击万赞 S+ 档。")
-        if perf["engagement_rate"] is not None and perf["engagement_rate"] >= target and perf["likes"] >= floor:
-            suggestions.append("点赞与互动率均达标，保持选题与表达节奏。")
+        # Likes floor / ladder suggestions apply only when likes are visible.
+        # In partial_plays mode likes are hidden on the card, so the plays band
+        # already drives the tier; do not penalize on an unseen likes number.
+        likes_based = perf["data_complete"] != "partial_plays"
+        ladder_cat = "ai" if category_key == "ai" else "real"
+        if likes_based:
+            ai_floor = 100
+            real_floor = 1000
+            floor = ai_floor if ladder_cat == "ai" else real_floor
+            floor_label = "百赞" if ladder_cat == "ai" else "千赞"
+            if perf["likes"] < floor:
+                blockers.append(f"点赞未达{floor_label}通过门槛，需优化开场钩子与点赞引导。")
+            elif ladder_cat == "real" and perf["likes"] < 10000:
+                suggestions.append("点赞已过千但未过万，可强化完播与互动话题，冲击万赞 S 档。")
+            elif ladder_cat == "real" and perf["likes"] < 100000:
+                suggestions.append("点赞已过万但未到十万，可延续选题与表达节奏，冲击十万赞 S+ 档。")
+            elif ladder_cat == "ai" and perf["likes"] < 1000:
+                suggestions.append("点赞已过百但未过千，可强化完播与互动话题，冲击千赞 S 档。")
+            elif ladder_cat == "ai" and perf["likes"] < 10000:
+                suggestions.append("点赞已过千但未到万，可延续选题与表达节奏，冲击万赞 S+ 档。")
+            if perf["engagement_rate"] is not None and perf["engagement_rate"] >= target and perf["likes"] >= floor:
+                suggestions.append("点赞与互动率均达标，保持选题与表达节奏。")
 
         if category_key == "unknown":
             blockers.append("视频类别待确认：请结合画面左下角 AI 标签或真人实拍特征复核归类。")

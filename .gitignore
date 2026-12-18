@@ -7,6 +7,7 @@ venv/
 
 # Runtime feedback logs and learned patterns
 assets/feedback/*.jsonl
+assets/feedback/daily-*.json
 assets/feedback/learned-patterns.json
 
 # Self-iteration backups and logs

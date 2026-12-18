@@ -162,6 +162,24 @@ class TestPerformanceEngine(unittest.TestCase):
         self.assertEqual(report["tier"], "C")
         self.assertEqual(report["verdict"], "reject")
 
+    def test_partial_plays_high_tier_by_plays(self):
+        # B站/懂车帝 list view: plays public, likes hidden on the card.
+        report = performance_engine.review(
+            {"plays": 1_200_000, "likes": 0, "comments": 0,
+             "favorites": 0, "shares": 0, "danmaku": 0}, "bilibili")
+        self.assertEqual(report["breakdown"]["data_complete"], "partial_plays")
+        self.assertIsNone(report["breakdown"]["engagement_rate"])
+        self.assertEqual(report["tier"], "S+")
+        self.assertEqual(report["verdict"], "pass")
+        self.assertFalse(any("点赞" in b for b in report["blockers"]))
+
+    def test_partial_plays_low_tier_by_plays(self):
+        report = performance_engine.review(
+            {"plays": 400, "likes": 0}, "dongchedi")
+        self.assertEqual(report["breakdown"]["data_complete"], "partial_plays")
+        self.assertEqual(report["tier"], "C")
+        self.assertEqual(report["verdict"], "reject")
+
     def test_guard_block_forces_reject(self):
         report = performance_engine.review(GOOD_PERF, "dongchedi", guard_verdict="block")
         self.assertEqual(report["verdict"], "reject")
