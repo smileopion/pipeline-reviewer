@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T20:23:54+08:00",
+  "updated_at": "2026-12-18T21:23:08+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -97,6 +97,18 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "套娃嵌套叠叠乐",
+        "type": "meme",
+        "platforms": [
+          "douyin",
+          "bilibili"
+        ],
+        "note": "借多层套娃结构做年度/名场面堆叠，不照搬具体梗",
+        "first_seen": "2026-12-18T21:23:08+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -864,6 +876,42 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "假设性推演选题",
+        "type": "topic",
+        "platforms": [
+          "bilibili",
+          "douyin"
+        ],
+        "note": "假如……会怎样的递进设问选题",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "冷门食材/物件冷知识",
+        "type": "topic",
+        "platforms": [
+          "bilibili",
+          "douyin"
+        ],
+        "note": "被误解日常事物的反差科普",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "社会事件时间线复盘",
+        "type": "topic",
+        "platforms": [
+          "bilibili",
+          "douyin"
+        ],
+        "note": "多方观点并置的事件纪实",
+        "first_seen": "2026-12-18T21:23:08+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1854,6 +1902,62 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T20:23:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "观点吐槽演绎型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili",
+          "douyin"
+        ],
+        "note": "冲突观点前置+反差演绎分段说理",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "假设设定推演型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "条件分支递进推演，步步设问",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "生活坚持纪实型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "固定机位长镜头记录日常坚持",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "手工巨物DIY记录型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "材料堆叠延时+成果揭幕反差",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "社会议题事件纪实型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "时间线复盘+当事人叙述",
+        "first_seen": "2026-12-18T21:23:08+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -2862,6 +2966,52 @@
         "first_seen": "2026-12-18T20:23:54+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "固定机位长镜头环境留白",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "纪实场景用稳定机位与留白，避免频繁运镜",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "实物镜头+动画图解对照",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili",
+          "douyin"
+        ],
+        "note": "科普用实物与动画双轨对照",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多层套娃嵌套卡点混剪",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili",
+          "douyin"
+        ],
+        "note": "高密度嵌套剪辑配合卡点节奏",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "延时+步骤特写成果揭幕",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "DIY过程延时与特写，结尾成果反差",
+        "first_seen": "2026-12-18T21:23:08+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -3074,6 +3224,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI玄幻/爽文短剧连载合集",
+          "type": "format",
+          "platforms": [],
+          "note": "即梦AI短剧集数连载，强收藏导向",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐情绪歌单合集",
+          "type": "format",
+          "platforms": [],
+          "note": "黑底字幕+原唱切片卡点推歌",
+          "first_seen": "2026-12-18T21:23:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -3499,6 +3667,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "新游配队/抽卡实况",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视争议精讲点评",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -4021,6 +4207,33 @@
           "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "AI玄幻短剧连载型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏配队攻略型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视万字精讲点评型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -4253,6 +4466,24 @@
           "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "片花混剪+口播评述观点前置",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "角色图鉴罗列+面板特写清单节奏",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ]
     },
@@ -4283,6 +4514,24 @@
           "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "多人多车人物盘点",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "车型选购答疑",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "topics": [
@@ -4301,6 +4550,33 @@
           "platforms": [],
           "note": "多车型辅助驾驶同场对决，结论可追溯。",
           "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "轻穿越通勤体验",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "性价比车型答疑",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "新车实测点评",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -4413,6 +4689,24 @@
           "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "自驾穿越体验型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "车型实测点评型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -4431,6 +4725,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "户外路况跟拍+座舱体验切换",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "外观内饰实拍+口播结论卖点特写",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -4682,6 +4994,42 @@
           "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "年度套娃鬼畜二创",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "拟人化角色科普",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "考前干货速通教学",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "产业地理宏大纪实",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "topics": [
@@ -4907,6 +5255,42 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史人物命运考据",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "医疗/身体原理科普",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "科技装置手工实测",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "动漫/游戏二创对战演绎",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -5336,6 +5720,42 @@
           "first_seen": "2026-12-18T20:23:54+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "历史人物故事解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "医疗纪实科普型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "科技手工实测型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "拟人化科普型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -5660,6 +6080,33 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T20:23:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "史料画像+讲述口播命运线推进",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "航拍农田+产业链镜头宏大叙事",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手术画面+动画原理对照分步讲解",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T21:23:08+08:00",
           "strength": "medium",
           "stale": false
         }
