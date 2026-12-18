@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T15:21:44+08:00",
+  "updated_at": "2026-12-18T16:23:13+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -35,6 +35,24 @@
         "note": "标题先抛认知反差或疑问，再在视频里给结论；不使用未验证的定性词。",
         "first_seen": "2026-12-18T12:11:06+08:00",
         "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "名场面包袱复刻",
+        "type": "meme",
+        "platforms": [],
+        "note": "借用反差包袱的表达节奏，不照搬具体台词",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "观察室拼图式悬念",
+        "type": "meme",
+        "platforms": [],
+        "note": "残缺视角补全叙事的钩子节奏",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
         "stale": false
       }
     ],
@@ -405,6 +423,96 @@
         "platforms": [],
         "note": "对局剪辑+卡点配乐+挑战结果",
         "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "综艺观察室切片",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐现场锐评",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "情感遗憾续集",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏主播圆梦",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "手工DIY礼物",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "混动技术科普",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "中外物价对比",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视二创玩梗",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "汽车真实实测",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "乡村女性议题",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -812,6 +920,114 @@
         "platforms": [],
         "note": "本轮观察 1 条",
         "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "综艺观察室剪辑型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐现场锐评 reaction 型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "情感剧情续集纯享型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏主播名场面包袱型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "手工 DIY 情感好物型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "汽车技术科普型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "社会双场景对比纪实型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视搞笑二创配音型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "汽车真实体验实测型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "喜剧老剧鬼畜踩点型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视游戏高能混剪型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "社会议题人物跟拍纪录型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1248,12 +1464,130 @@
         "first_seen": "2026-12-18T15:21:44+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "观察室反应+正片切片情绪卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞台素材+观点旁白+曲风画面",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双人近景对话+情感氛围光影",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "主播对局画面+包袱特写快切",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "手工过程近景+成品惊喜反应",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "讲解旁白+车型资料穿插",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双场景对比探访+数据字幕",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视片段二次配音+夸张表情特写",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "第一视角购车体验+过程记录+结论反转",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "老剧片段踩点混剪+特效字幕",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "高能画面快剪+配乐驱动动作衔接",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "人物跟拍采访+纪实长镜头+旁白升华",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
   "platforms": {
     "douyin": {
-      "memes": [],
+      "memes": [
+        {
+          "term": "名场面包袱复刻",
+          "type": "meme",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
       "formats": [
         {
           "term": "章节分段长测",
@@ -1270,6 +1604,51 @@
           "platforms": [],
           "note": "AI 合成剧情混剪，须保留 AI 生成标识，不冒充真人实拍。",
           "first_seen": "2026-12-18T12:11:06+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综艺观察室切片",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐锐评 reaction",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "情感续集纯享",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏主播名场面",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手工DIY好物",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -1497,6 +1876,51 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T12:59:46+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综艺观察室",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐现场锐评",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "情感遗憾故事",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏主播圆梦",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手工DIY礼物",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -1762,9 +2186,100 @@
           "first_seen": "2026-12-18T15:21:44+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "综艺观察室剪辑型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐现场锐评 reaction 型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "情感剧情续集纯享型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏主播名场面包袱型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手工 DIY 情感好物型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
-      "visual_language": []
+      "visual_language": [
+        {
+          "term": "观察室反应+正片切片情绪卡点",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "舞台素材+观点旁白+曲风画面",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双人近景对话+情感氛围光影",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "主播对局画面+包袱特写快切",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手工过程近景+成品惊喜反应",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ]
     },
     "kuaishou": {
       "memes": [],
@@ -1901,7 +2416,17 @@
       "visual_language": []
     },
     "bilibili": {
-      "memes": [],
+      "memes": [
+        {
+          "term": "经典角色错位混搭玩梗",
+          "type": "meme",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
       "formats": [
         {
           "term": "一线记录纪录片",
@@ -1911,9 +2436,109 @@
           "first_seen": "2026-12-18T12:11:06+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "双场景对比纪实",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视搞笑二创",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "汽车真实实测",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "喜剧鬼畜踩点",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "高能混剪",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "议题人物纪录",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
-      "topics": [],
+      "topics": [
+        {
+          "term": "混动技术科普",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "中外物价对比",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视二创玩梗",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "汽车真实实测",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "乡村女性议题",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
       "script_types": [
         {
           "term": "海外反应搬运型",
@@ -1995,9 +2620,136 @@
           "first_seen": "2026-12-18T13:37:49+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "汽车技术科普型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "社会双场景对比纪实型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视搞笑二创配音型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "汽车真实体验实测型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "喜剧老剧鬼畜踩点型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视游戏高能混剪型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "社会议题人物跟拍纪录型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
-      "visual_language": []
+      "visual_language": [
+        {
+          "term": "讲解旁白+车型资料穿插",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双场景对比探访+数据字幕",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视片段二次配音+夸张表情特写",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "第一视角购车体验+过程记录+结论反转",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "老剧片段踩点混剪+特效字幕",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "高能画面快剪+配乐驱动动作衔接",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "人物跟拍采访+纪实长镜头+旁白升华",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ]
     }
   }
 }
