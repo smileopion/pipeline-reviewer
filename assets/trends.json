@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T17:21:34+08:00",
+  "updated_at": "2026-12-18T18:20:45+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -603,6 +603,96 @@
         "platforms": [],
         "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
         "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "漫威影视解析",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "三国历史演义",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "米哈游游戏新作",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音综人物成长对比",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "年度热门舞蹈盘点",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "生活搞笑纪实",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "悬疑剧追更解说",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "芯片产业科技科普",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "冬日快手食谱",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "历史轶事拟人演绎",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1235,6 +1325,123 @@
         "platforms": [],
         "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
         "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "电竞连载二创合集",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视悬念探案解析",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "历史解说连载型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏新作资讯快讯",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音综人物对比点评",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "年度热门舞蹈合集",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "生活搞笑纪实",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "真人反转搞笑剧情",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视特效二创混剪",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "悬疑剧连载解说",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "科技产业观点科普",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "美食食谱清单合集",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "拟人化历史演绎短剧",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1896,6 +2103,123 @@
         "first_seen": "2026-12-18T17:21:34+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "分集合集封面+人物反应表情快切+弹幕字幕条",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "角色特写+剧情倒叙+资料画面穿插+悬念旁白",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "史料画面+地图推演+口播旁白+分集标题卡",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "实机画面+卖点字幕条+快节奏卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞台片段+前后对比+情绪反应镜头+旁白锐评",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多人舞蹈串烧+年度热门曲目卡点+全景跟拍",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "跟拍纪实+生活场景+突发反应抓拍+字幕吐槽",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双人对白+表情特写+反转包袱+快切",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "特效镜头+人物合成+高燃踩点+字幕特效",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情片段+线索梳理+悬念旁白+分集标题",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "资料画面+人物观点口播+数据图表+时间线梳理",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "成品特写+步骤跟拍+食材清单字幕+暖光厨房",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "角色演绎+场景复原+剧情对白+字幕旁白",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -2054,6 +2378,33 @@
           "platforms": [],
           "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
           "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "分集连载合集",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "人物对比切片",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "资讯快讯",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -2380,6 +2731,42 @@
           "platforms": [],
           "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
           "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视悬念解析",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史解说连载",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏新作快讯",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音综对比点评",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -2735,6 +3122,51 @@
           "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "电竞连载二创合集",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视悬念探案解析",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史解说连载型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏新作资讯快讯",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音综人物对比点评",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -2825,6 +3257,51 @@
           "platforms": [],
           "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
           "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "分集合集封面+人物反应表情快切+弹幕字幕条",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "角色特写+剧情倒叙+资料画面穿插+悬念旁白",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "史料画面+地图推演+口播旁白+分集标题卡",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "实机画面+卖点字幕条+快节奏卡点",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "舞台片段+前后对比+情绪反应镜头+旁白锐评",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -3129,6 +3606,51 @@
           "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "年度盘点合集",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "纪实抓拍",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "反转剧情",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "特效二创",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "清单食谱",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "topics": [
@@ -3228,6 +3750,60 @@
           "platforms": [],
           "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
           "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "舞蹈盘点",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "搞笑纪实",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "悬疑剧解说",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "科技科普",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "美食食谱",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史演绎",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -3448,6 +4024,78 @@
           "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "年度热门舞蹈合集",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "生活搞笑纪实",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "真人反转搞笑剧情",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视特效二创混剪",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "悬疑剧连载解说",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "科技产业观点科普",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "美食食谱清单合集",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "拟人化历史演绎短剧",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -3583,6 +4231,78 @@
           "platforms": [],
           "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
           "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "多人舞蹈串烧+年度热门曲目卡点+全景跟拍",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "跟拍纪实+生活场景+突发反应抓拍+字幕吐槽",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双人对白+表情特写+反转包袱+快切",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "特效镜头+人物合成+高燃踩点+字幕特效",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情片段+线索梳理+悬念旁白+分集标题",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "资料画面+人物观点口播+数据图表+时间线梳理",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "成品特写+步骤跟拍+食材清单字幕+暖光厨房",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "角色演绎+场景复原+剧情对白+字幕旁白",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
         }
