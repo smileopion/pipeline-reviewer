@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T16:23:13+08:00",
+  "updated_at": "2026-12-18T17:21:34+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -52,6 +52,42 @@
         "platforms": [],
         "note": "残缺视角补全叙事的钩子节奏",
         "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "综艺吐槽式表达：装哭腔、鬼打墙式回答（仅借语气节奏，不照搬）",
+        "type": "meme",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "形象改造叙事：爆改反差人设（仅借结构，不照搬）",
+        "type": "meme",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏高燃开场：戴上耳机高端局（仅借沉浸氛围说法）",
+        "type": "meme",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "评测反差措辞：掀桌子（仅借冲突感，不做夸大定性）",
+        "type": "meme",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -513,6 +549,60 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双人联机合作游戏榜单推荐",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "阶层与物价超市对比纪实",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI影视角色二创混剪",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "油混HEV汽车技术观点讨论",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "青年成长社会议题人物纪录",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "节日礼物手工DIY过程",
+        "type": "topic",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1028,6 +1118,123 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T16:23:13+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情连载独白",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏榜单清单合集",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视情感名场面混剪",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "综艺冲突对质切片",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "手工DIY好物展示",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "汽车技术观点科普",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双场景对比横评纪实",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI影视二创混剪",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "汽车真实实测自述",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI MV鬼畜踩点",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "高燃影视游戏混剪",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "社会议题人物跟拍纪录",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏对局高光弹幕切片",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1572,6 +1779,123 @@
         "first_seen": "2026-12-18T16:23:13+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "章节式旁白结构：时间节点小标题分段，情绪旁白配氛围BGM",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多片段快剪串烧配卖点字幕，榜单条目逐条推进",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "人物对白情绪特写推进，竖屏裁切原剧片段",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "冲突点快切加反应表情镜头，中近景对话为主",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "手部特写与成品展示，平铺过程镜头",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "口播配车型画面并置，观点设问开场分段讲解",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双场景画面对比加数字旁白，探店纪实手持视角",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI换脸多镜头拼贴卡点，影视场景与拟人角色交替",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车主自述实车记录，悬念设问开场长视频展开",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI表演踩点鼓点鬼畜剪辑，人物随节拍切换",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "高燃片段快剪加BGM推进，镜头随音乐情绪切转",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "纪实手持跟拍采访对白，受访者叙述与环境镜头结合",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "对局高光短平快切片，弹幕节奏与剪辑点对齐",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+        "first_seen": "2026-12-18T17:21:34+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -1584,6 +1908,42 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综艺吐槽式表达：装哭腔、鬼打墙式回答（仅借语气节奏，不照搬）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "形象改造叙事：爆改反差人设（仅借结构，不照搬）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏高燃开场：戴上耳机高端局（仅借沉浸氛围说法）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "评测反差措辞：掀桌子（仅借冲突感，不做夸大定性）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -1649,6 +2009,51 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情连载独白",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综艺冲突切片",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏榜单合集",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视情感混剪",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手工DIY展示",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -1921,6 +2326,60 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双人联机合作游戏榜单推荐",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "阶层与物价超市对比纪实",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI影视角色二创混剪",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "油混HEV汽车技术观点讨论",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "青年成长社会议题人物纪录",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "节日礼物手工DIY过程",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -2231,6 +2690,51 @@
           "first_seen": "2026-12-18T16:23:13+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "剧情连载独白",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏榜单清单合集",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视情感名场面混剪",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综艺冲突对质切片",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手工DIY好物展示",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -2276,6 +2780,51 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "章节式旁白结构：时间节点小标题分段，情绪旁白配氛围BGM",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "多片段快剪串烧配卖点字幕，榜单条目逐条推进",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "人物对白情绪特写推进，竖屏裁切原剧片段",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "冲突点快切加反应表情镜头，中近景对话为主",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "手部特写与成品展示，平铺过程镜头",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -2425,6 +2974,42 @@
           "first_seen": "2026-12-18T16:23:13+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "综艺吐槽式表达：装哭腔、鬼打墙式回答（仅借语气节奏，不照搬）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "形象改造叙事：爆改反差人设（仅借结构，不照搬）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏高燃开场：戴上耳机高端局（仅借沉浸氛围说法）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "评测反差措辞：掀桌子（仅借冲突感，不做夸大定性）",
+          "type": "meme",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "formats": [
@@ -2490,6 +3075,60 @@
           "first_seen": "2026-12-18T16:23:13+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "技术科普长视频",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "对比横评纪实",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI二创混剪",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "鬼畜踩点MV",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "议题跟拍纪录",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏高光切片",
+          "type": "format",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "topics": [
@@ -2535,6 +3174,60 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双人联机合作游戏榜单推荐",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "阶层与物价超市对比纪实",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI影视角色二创混剪",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "油混HEV汽车技术观点讨论",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "青年成长社会议题人物纪录",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "节日礼物手工DIY过程",
+          "type": "topic",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -2683,6 +3376,78 @@
           "first_seen": "2026-12-18T16:23:13+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "汽车技术观点科普",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双场景对比横评纪实",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI影视二创混剪",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "汽车真实实测自述",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI MV鬼畜踩点",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "高燃影视游戏混剪",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "社会议题人物跟拍纪录",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏对局高光弹幕切片",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -2746,6 +3511,78 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T16:23:13+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "口播配车型画面并置，观点设问开场分段讲解",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双场景画面对比加数字旁白，探店纪实手持视角",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI换脸多镜头拼贴卡点，影视场景与拟人角色交替",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "车主自述实车记录，悬念设问开场长视频展开",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI表演踩点鼓点鬼畜剪辑，人物随节拍切换",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "高燃片段快剪加BGM推进，镜头随音乐情绪切转",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "纪实手持跟拍采访对白，受访者叙述与环境镜头结合",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "对局高光短平快切片，弹幕节奏与剪辑点对齐",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "本轮公开对标观察，跨品类仅借鉴结构与手法",
+          "first_seen": "2026-12-18T17:21:34+08:00",
           "strength": "medium",
           "stale": false
         }
