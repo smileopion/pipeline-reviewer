@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T23:26:00+08:00",
+  "updated_at": "2026-12-19T00:24:53+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -154,6 +154,51 @@
         "platforms": [],
         "note": "抒情/情怀段用短句字幕配合BGM铺陈情绪。",
         "first_seen": "2026-12-18T23:26:00+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "立场直给吐槽钩子",
+        "type": "meme",
+        "platforms": [],
+        "note": "开场即亮明褒贬立场，不满点对应画面快切；只借表达节奏，不搬具体台词。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "抽象梗密集快剪",
+        "type": "meme",
+        "platforms": [],
+        "note": "高能画面与抽象梗字幕连续抛出，节奏密集；只借梗点节奏。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "悬念递进计策回合",
+        "type": "meme",
+        "platforms": [],
+        "note": "案例按回合递进，悬念层层揭开；只借叙事结构。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "温情合唱情绪共鸣",
+        "type": "meme",
+        "platforms": [],
+        "note": "围坐合唱与反应表情带动温情情绪；只借情绪铺陈节奏。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "章节要点分段演唱",
+        "type": "meme",
+        "platforms": [],
+        "note": "长视频用章节要点分段，每段独立成钩。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1110,6 +1155,69 @@
         "platforms": [],
         "note": "沉浸看车、配置解读、轮胎选型等用车保养内容。",
         "first_seen": "2026-12-18T23:26:00+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI甜宠与脑洞连载短剧",
+        "type": "topic",
+        "platforms": [],
+        "note": "AI 生成校园甜宠、萌宠脑洞、剧情合集，分集追更打包。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视综艺吐槽与名场面怀旧",
+        "type": "topic",
+        "platforms": [],
+        "note": "新片吐槽点评、综艺切片、动漫名场面怀旧混剪。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "竞技真人秀与游戏整活",
+        "type": "topic",
+        "platforms": [],
+        "note": "竞技赛事解说、游戏抽象整活混剪。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "技能教学与美食治愈",
+        "type": "topic",
+        "platforms": [],
+        "note": "刀工/基本功分步教学；美食制作治愈氛围向。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐合唱现场与歌曲合集",
+        "type": "topic",
+        "platforms": [],
+        "note": "合唱现场实录、热播歌曲串烧、家人合唱 reaction。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "冬季长途实测与二手车行情",
+        "type": "topic",
+        "platforms": [],
+        "note": "纯电冬季长途续航补能实测；二手车保值率行情解读。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车型沉浸试车体验",
+        "type": "topic",
+        "platforms": [],
+        "note": "车内外观第一视角沉浸试车与配置讲解。",
+        "first_seen": "2026-12-19T00:24:53+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -2608,6 +2716,213 @@
         "first_seen": "2026-12-18T23:26:00+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "影视吐槽点评型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏抽象整活混剪型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "谋略叙事解说型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "情景喜剧段子型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "竞技真人秀解说型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "技能教学拆解型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "美食治愈氛围型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影评锐评观点型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "历史剧情搞笑解说型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI音乐MV型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI动画连载型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI校园甜宠连载型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐MV混剪型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "真人清唱合集型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI剧情合集型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "动漫名场面剪辑型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI情感辩论型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "合唱现场实录型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "热播歌曲合集型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "家人合唱reaction型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "冬季长途实测纪实型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "沉浸式试车体验型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "二手车行情解读型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ],
     "visual_language": [
@@ -4038,6 +4353,159 @@
         "first_seen": "2026-12-18T23:26:00+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "口播+影视切片混剪观点分段",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "高能画面快剪+抽象梗字幕密集卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "谋略案例切片+旁白悬念递进",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "真人情景演绎+段子冲突包袱卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "竞技片段+解说旁白故事线梳理",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "技能特写+口播分步手部跟拍",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "制作近景+慢镜治愈氛围铺陈",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影片切片+锐评口播争议点字幕",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "历史剧情混剪+搞笑旁白名场面卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI画面随乐句卡点+歌词字幕同步",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "动作场面快切+集尾留钩",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "合唱现场和声镜头交替+情绪带动",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多人歌曲串烧+副歌钩子衔接",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "家人围坐合唱+反应表情温情近景",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "自驾路况+补能纪实+数据对照穿插",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车内外观环绕+第一视角配置讲解",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "行情口播+车辆画面+保值率对比",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-19T00:24:53+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -4113,6 +4581,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "立场直给吐槽钩子",
+          "type": "meme",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "温情合唱情绪共鸣",
+          "type": "meme",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -4358,6 +4844,60 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI剧情合集",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐MV混剪",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "合唱现场实录",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "歌曲串烧合集",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "家人合唱reaction",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视吐槽切片",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -4891,6 +5431,33 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI甜宠与脑洞连载短剧",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视综艺吐槽与名场面怀旧",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐合唱现场与歌曲合集",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -5566,6 +6133,96 @@
           "first_seen": "2026-12-18T23:26:00+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "AI校园甜宠连载型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐MV混剪型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "真人清唱合集型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI剧情合集型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "动漫名场面剪辑型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI情感辩论型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "合唱现场实录型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "热播歌曲合集型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "家人合唱reaction型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视吐槽点评型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -5879,6 +6536,60 @@
           "first_seen": "2026-12-18T23:26:00+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "角色对话正反打+漫剧分镜",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "素材混剪+歌词字幕副歌推高",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "章节要点分段演唱人声近景",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "合唱现场和声镜头交替",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "家人围坐合唱+反应表情近景",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "片花+吐槽口播不满点快切",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ]
     },
@@ -5896,7 +6607,7 @@
           "type": "meme",
           "platforms": [],
           "note": "",
-          "first_seen": "2026-12-18T23:26:00+08:00",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -5980,6 +6691,33 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "长途实测纪实",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "沉浸试车体验",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "二手车行情解读",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -6081,6 +6819,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "冬季长途实测与二手车行情",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "车型沉浸试车体验",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -6274,6 +7030,33 @@
           "first_seen": "2026-12-18T23:26:00+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "冬季长途实测纪实型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "沉浸式试车体验型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "二手车行情解读型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -6357,6 +7140,33 @@
           "first_seen": "2026-12-18T23:26:00+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "自驾路况+补能纪实+数据对照穿插",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "车内外观环绕+第一视角配置讲解",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "行情口播+车辆画面+保值率对比",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ]
     },
@@ -6431,6 +7241,33 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "抽象梗密集快剪",
+          "type": "meme",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "悬念递进计策回合",
+          "type": "meme",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "章节要点分段演唱",
+          "type": "meme",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -6757,6 +7594,60 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "竞技真人秀解说",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "技能教学教程",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "美食治愈纪实",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI音乐MV",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI动画连载",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史搞笑解说",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -7119,6 +8010,33 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "竞技真人秀与游戏整活",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "技能教学与美食治愈",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视综艺吐槽与名场面怀旧",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -7746,6 +8664,96 @@
           "first_seen": "2026-12-18T23:26:00+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "影视吐槽点评型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏抽象整活混剪型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "谋略叙事解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "竞技真人秀解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "技能教学拆解型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "美食治愈氛围型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影评锐评观点型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史剧情搞笑解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI音乐MV型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI动画连载型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -8205,6 +9213,60 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T23:26:00+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "口播+影视切片混剪观点分段",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "高能画面快剪+抽象梗字幕密集卡点",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "技能特写+口播分步手部跟拍",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "制作近景+慢镜治愈氛围铺陈",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史剧情混剪+搞笑旁白名场面卡点",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI画面随乐句卡点+歌词字幕同步",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-19T00:24:53+08:00",
           "strength": "medium",
           "stale": false
         }
