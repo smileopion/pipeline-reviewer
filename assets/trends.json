@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T18:20:45+08:00",
+  "updated_at": "2026-12-18T19:21:08+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -693,6 +693,141 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视吐槽连载",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏剧情连载",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "搞笑反转剧情",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "特摄怀旧盘点",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "电视剧情绪共情",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "说唱音乐",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "辩论金句",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "生活纪实",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视二创混剪",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "文案对比吐槽",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI MV",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "动漫踩点",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "历史人物志",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "家族史纪实",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "科幻设定科普",
+        "type": "topic",
+        "platforms": [],
+        "note": "",
+        "first_seen": "2026-12-18T19:21:08+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1442,6 +1577,193 @@
         "platforms": [],
         "note": "",
         "first_seen": "2026-12-18T18:20:45+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视爆笑连载解说型",
+        "type": "script_type",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "分集连载，片名+吐槽梗开场",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏剧情连载型",
+        "type": "script_type",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "任务线集数连续，主播解说推进",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "真人反转型剧情",
+        "type": "script_type",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "多人对话铺垫误会，结尾包袱反转",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "怀旧盘点合集型",
+        "type": "script_type",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "一口气串讲多部角色现状",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视剧情绪解析型",
+        "type": "script_type",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "抓高光情绪点，旁白拆解处境",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "说唱演唱型",
+        "type": "script_type",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "歌词叙事，氛围先行",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "辩论名场面切片型",
+        "type": "script_type",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "辩题抛问，正反交锋，金句收尾",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "生活纪实 vlog 型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "日常回应式开场，片段串联",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视特效二创混剪型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "吐槽视角重组名场面",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "双组对比吐槽型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "两组并列对照，差异拆解",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐现场混剪型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "舞台纯享，演唱情绪为主",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI MV 二创型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "AI 生成画面配歌曲节奏",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视台词混剪型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "金句串联，情绪递进",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "动漫踩点混剪型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "音乐驱动，角色名场面串联",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "历史人物演绎型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "拟人化叙事串讲生平",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "家族史纪实型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "跨年代家族变迁时间线",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "科幻设定科普型",
+        "type": "script_type",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "假设提问逐层推演",
+        "first_seen": "2026-12-18T19:21:08+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -2220,6 +2542,182 @@
         "first_seen": "2026-12-18T18:20:45+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "影视片段快切+吐槽字幕",
+        "type": "visual_language",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "解说配音贯穿，分集标题连载钩子",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏实况画面+主播解说",
+        "type": "visual_language",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "任务剧情随集数推进",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多人对话站位固定+包袱反转收尾",
+        "type": "visual_language",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "台词节奏密集，现场调度",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "角色资料画面串讲+时间线盘点",
+        "type": "visual_language",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "快节奏切换人物片段",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情片段+情绪点旁白+痛点字幕",
+        "type": "visual_language",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "高光情绪点强化共情",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "真人说唱特写+氛围空镜+歌词字幕",
+        "type": "visual_language",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "情绪随演唱推进",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "辩论现场+金句字幕+完整版切片",
+        "type": "visual_language",
+        "platforms": [
+          "douyin"
+        ],
+        "note": "观点正反交锋",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "日常跟拍第一视角记录",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "节奏舒缓真实",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多段影视拼接+特效卡点+吐槽配音",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "包袱靠台词反差",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "前后并列对照+口播拆解",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "文案案例穿插",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞台演唱画面+歌词字幕",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "情绪随曲目推进",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "AI 生成画面+歌曲卡点转场",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "MV 结构",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视台词拼接+情绪卡点",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "金句字幕",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "动漫名场面按节拍卡点+DJ 鼓点转场",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "高能混剪",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "人物演绎画面+旁白串讲时间线",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "生平推进",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "动画画面+设定逐层推演",
+        "type": "visual_language",
+        "platforms": [
+          "bilibili"
+        ],
+        "note": "假设场景展开",
+        "first_seen": "2026-12-18T19:21:08+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ]
   },
@@ -2386,7 +2884,7 @@
           "type": "format",
           "platforms": [],
           "note": "",
-          "first_seen": "2026-12-18T18:20:45+08:00",
+          "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
         },
@@ -2405,6 +2903,24 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "名场面完整版切片",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "一口气盘点合集",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -2767,6 +3283,69 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视吐槽",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏剧情",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "搞笑反转",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "怀旧盘点",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "情绪共情",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "说唱",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "辩论金句",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -3167,6 +3746,83 @@
           "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "影视爆笑连载解说型",
+          "type": "script_type",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏剧情连载型",
+          "type": "script_type",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "真人反转型剧情",
+          "type": "script_type",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "怀旧盘点合集型",
+          "type": "script_type",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视剧情绪解析型",
+          "type": "script_type",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "说唱演唱型",
+          "type": "script_type",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "辩论名场面切片型",
+          "type": "script_type",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -3302,6 +3958,83 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视片段快切+吐槽字幕",
+          "type": "visual_language",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏实况画面+主播解说",
+          "type": "visual_language",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "多人对话站位固定+包袱反转收尾",
+          "type": "visual_language",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "角色资料画面串讲+时间线盘点",
+          "type": "visual_language",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情片段+情绪点旁白+痛点字幕",
+          "type": "visual_language",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "真人说唱特写+氛围空镜+歌词字幕",
+          "type": "visual_language",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "辩论现场+金句字幕+完整版切片",
+          "type": "visual_language",
+          "platforms": [
+            "douyin"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -3651,6 +4384,33 @@
           "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "VS 并列对比",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "假设提问推演",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "名场面混剪合集",
+          "type": "format",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "topics": [
@@ -3804,6 +4564,78 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "生活纪实",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视二创",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "文案对比",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI MV",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "动漫踩点",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史人物志",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "家族史",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "科幻科普",
+          "type": "topic",
+          "platforms": [],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -4096,6 +4928,116 @@
           "first_seen": "2026-12-18T18:20:45+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "生活纪实 vlog 型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视特效二创混剪型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "双组对比吐槽型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐现场混剪型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI MV 二创型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视台词混剪型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "动漫踩点混剪型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "历史人物演绎型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "家族史纪实型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "科幻设定科普型",
+          "type": "script_type",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": [
@@ -4303,6 +5245,105 @@
           "platforms": [],
           "note": "",
           "first_seen": "2026-12-18T18:20:45+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "日常跟拍第一视角记录",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "多段影视拼接+特效卡点+吐槽配音",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "前后并列对照+口播拆解",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "舞台演唱画面+歌词字幕",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "AI 生成画面+歌曲卡点转场",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视台词拼接+情绪卡点",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "动漫名场面按节拍卡点+DJ 鼓点转场",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "人物演绎画面+旁白串讲时间线",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "动画画面+设定逐层推演",
+          "type": "visual_language",
+          "platforms": [
+            "bilibili"
+          ],
+          "note": "",
+          "first_seen": "2026-12-18T19:21:08+08:00",
           "strength": "medium",
           "stale": false
         }
