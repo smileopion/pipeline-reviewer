@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.2.0",
   "policy": {
     "network_enabled": false,
     "require_checksum": true,
@@ -15,5 +15,11 @@
     "scripts/",
     "../dialogue-defense-guard/"
   ],
-  "iteration_log": []
+  "iteration_log": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-18",
+      "change": "新增 AI / 真人 / 混合 / 待确认分类器；各类别独立点赞档位（AI 百赞 A，真人千赞 A、万赞 S、十万赞 S+）与独立阶段权重；链路报告携带类别与类别权重。"
+    }
+  ]
 }

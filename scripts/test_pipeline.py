@@ -31,6 +31,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 import pipeline_review  # noqa: E402
 import route_stage  # noqa: E402
 import performance_engine  # noqa: E402
+import category_classifier  # noqa: E402
 
 
 GOOD_SCRIPT = (
@@ -47,15 +48,23 @@ GOOD_VIDEO = (
 )
 GOOD_PERF = {
     "plays": 12000, "likes": 1350, "comments": 120,
-    "favorites": 90, "shares": 40, "danmaku": 18,
+    "favorites": 90, "shares": 40, "danmaku": 18, "category": "real",
+}
+REAL_S_PERF = {
+    "plays": 60000, "likes": 12000, "comments": 600,
+    "favorites": 400, "shares": 200, "danmaku": 50, "category": "real",
+}
+REAL_SPLUS_PERF = {
+    "plays": 500000, "likes": 120000, "comments": 6000,
+    "favorites": 4000, "shares": 2000, "danmaku": 500, "category": "real",
 }
 MID_PERF = {
     "plays": 8000, "likes": 250, "comments": 60,
-    "favorites": 30, "shares": 10, "danmaku": 5,
+    "favorites": 30, "shares": 10, "danmaku": 5, "category": "ai",
 }
 LOW_PERF = {
     "plays": 5000, "likes": 30, "comments": 8,
-    "favorites": 4, "shares": 2, "danmaku": 1,
+    "favorites": 4, "shares": 2, "danmaku": 1, "category": "real",
 }
 
 
@@ -99,20 +108,28 @@ class TestRouterWhitebox(unittest.TestCase):
 
 class TestPerformanceEngine(unittest.TestCase):
     def test_high_performance_tier_s(self):
-        report = performance_engine.review(GOOD_PERF, "douyin")
+        report = performance_engine.review(REAL_S_PERF, "douyin")
         self.assertTrue(report["breakdown"]["data_complete"])
+        self.assertEqual(report["category"], "real")
         self.assertEqual(report["tier"], "S")
         self.assertEqual(report["verdict"], "pass")
         self.assertGreaterEqual(report["composite"], 85)
 
+    def test_real_splus_tier(self):
+        report = performance_engine.review(REAL_SPLUS_PERF, "douyin")
+        self.assertEqual(report["tier"], "S+")
+        self.assertEqual(report["verdict"], "pass")
+
     def test_mid_performance_tier_a(self):
         report = performance_engine.review(MID_PERF, "kuaishou")
         self.assertEqual(report["platform_label"], "快手")
+        self.assertEqual(report["category"], "ai")
         self.assertEqual(report["tier"], "A")
         self.assertGreaterEqual(report["composite"], 70)
 
     def test_low_performance_tier_c(self):
         report = performance_engine.review(LOW_PERF, "bilibili")
+        self.assertEqual(report["category"], "real")
         self.assertEqual(report["tier"], "C")
         self.assertEqual(report["verdict"], "reject")
         self.assertLess(report["composite"], 55)
@@ -167,7 +184,8 @@ class TestOrchestratorWhitebox(unittest.TestCase):
         report = pipeline_review.review_pipeline(payload, "dongchedi")
         self.assertTrue(report["data_first"])
         self.assertTrue(report["stages"]["performance"]["available"])
-        self.assertEqual(report["tier"], "S")
+        self.assertEqual(report["category"], "real")
+        self.assertEqual(report["tier"], "A")
         self.assertEqual(report["composite"], report["stages"]["performance"]["composite"])
 
     def test_missing_performance_falls_back_to_content(self):
@@ -199,6 +217,57 @@ class TestOrchestratorWhitebox(unittest.TestCase):
         report = pipeline_review.review_pipeline(payload, "dongchedi")
         for item in report["blockers"] + report["suggestions"]:
             self.assertTrue(item.startswith("【"))
+
+
+class TestCategoryClassification(unittest.TestCase):
+    def test_ai_signal(self):
+        result = category_classifier.classify("左下角有 AI 生成标签，数字人口播")
+        self.assertEqual(result["category"], "ai")
+        self.assertEqual(result["category_label"], "AI 视频")
+
+    def test_real_signal(self):
+        result = category_classifier.classify("真人出镜，车主现场实拍")
+        self.assertEqual(result["category"], "real")
+        self.assertEqual(result["category_label"], "真人视频")
+
+    def test_mixed_signal(self):
+        result = category_classifier.classify("真人出镜，AI 绘图片头")
+        self.assertEqual(result["category"], "mixed")
+
+    def test_unknown_signal(self):
+        result = category_classifier.classify("")
+        self.assertEqual(result["category"], "unknown")
+
+    def test_explicit_alias(self):
+        result = category_classifier.classify("", "真人")
+        self.assertEqual(result["category"], "real")
+
+    def test_category_thresholds(self):
+        ai_pass = performance_engine.review({"plays": 3000, "likes": 150, "category": "ai"}, "generic")
+        self.assertEqual(ai_pass["tier"], "A")
+        ai_low = performance_engine.review({"plays": 3000, "likes": 99, "category": "ai"}, "generic")
+        self.assertEqual(ai_low["tier"], "B")
+        real_pass = performance_engine.review({"plays": 12000, "likes": 1000, "category": "real"}, "generic")
+        self.assertEqual(real_pass["tier"], "A")
+        real_mid = performance_engine.review({"plays": 12000, "likes": 999, "category": "real"}, "generic")
+        self.assertEqual(real_mid["tier"], "B")
+        real_s = performance_engine.review({"plays": 60000, "likes": 10000, "category": "real"}, "generic")
+        self.assertEqual(real_s["tier"], "S")
+        real_splus = performance_engine.review(
+            {"plays": 500000, "likes": 100000, "category": "real"}, "generic")
+        self.assertEqual(real_splus["tier"], "S+")
+
+    def test_pipeline_carries_category(self):
+        payload = {
+            "stages": ["performance"],
+            "category": "ai",
+            "notes": "AI 生成，数字人",
+            "texts": {"performance": MID_PERF},
+        }
+        report = pipeline_review.review_pipeline(payload, "douyin")
+        self.assertEqual(report["category"], "ai")
+        self.assertEqual(report["category_label"], "AI 视频")
+        self.assertEqual(report["category_weights"]["script"], 0.28)
 
 
 class TestGuardChainCLI(unittest.TestCase):

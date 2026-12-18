@@ -3,17 +3,19 @@
 Performance (real-platform-data) audit engine for the pipeline-reviewer.
 
 Scores an already-published work using its real creator-center metrics:
-plays, likes, comments, favorites, shares, danmaku. The composite blends a
-likes band score (60%) and an engagement-rate score (40%), then maps to an
-S/A/B/C tier. Content six-dimension scores live in the sibling specialist
-engines; this engine does not override data-driven tiers.
+plays, likes, comments, favorites, shares, danmaku. The work is first
+classified as AI / real / mixed / unknown, then mapped to a category-specific
+likes band (AI 百赞 A; 真人 千赞 A / 万赞 S / 十万赞 S+; mixed aligns real).
+The composite blends a likes band score (60%) and an engagement-rate score
+(40%). Content six-dimension scores live in the sibling specialist engines;
+this engine does not override data-driven tiers.
 
 Data is treated as evidence only. Missing/zero metrics are reported as
 insufficient data rather than fabricated numbers.
 
 Usage:
     python performance_engine.py --platform douyin \
-        --metrics '{"plays": 12000, "likes": 1350, "comments": 120, "favorites": 90, "shares": 40, "danmaku": 18}'
+        --metrics '{"plays": 12000, "likes": 1350, "comments": 120, "favorites": 90, "shares": 40, "danmaku": 18, "category": "ai", "notes": "左下角 AI 生成标签"}'
     python performance_engine.py --metrics-file metrics.json --platform kuaishou
 """
 
@@ -25,6 +27,9 @@ from pathlib import Path
 RUBRIC_PATH = Path(__file__).resolve().parent.parent / "assets" / "performance_rubric.json"
 INTERACTION_KEYS = ("likes", "comments", "favorites", "shares", "danmaku")
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import category_classifier  # noqa: E402
+
 
 def load_rubric(path: Path = RUBRIC_PATH) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
@@ -35,11 +40,11 @@ def resolve_platform(name: str, rubric: dict) -> str:
     return rubric.get("aliases", {}).get(key, "generic")
 
 
-def _band_score(value: float, bands: list[dict], key: str) -> tuple[float, dict]:
+def _band(value: float, bands: list[dict]) -> dict:
     for band in bands:
         if value >= band["min"]:
-            return band[key], band
-    return bands[-1][key], bands[-1]
+            return band
+    return bands[-1]
 
 
 def engagement_rate(metrics: dict) -> float | None:
@@ -50,10 +55,11 @@ def engagement_rate(metrics: dict) -> float | None:
     return round(interactions / plays * 100, 2)
 
 
-def score_performance(metrics: dict, rubric: dict, platform: str) -> dict:
+def score_performance(metrics: dict, rubric: dict, category: str) -> dict:
     likes = float(metrics.get("likes") or 0)
     rate = engagement_rate(metrics)
     weights = rubric["score_weights"]
+    bands = rubric["categories"].get(category, rubric["categories"]["unknown"])["tiers"]
 
     if rate is None:
         return {
@@ -63,37 +69,52 @@ def score_performance(metrics: dict, rubric: dict, platform: str) -> dict:
             "likes_score": 0,
             "engagement_score": 0,
             "composite": 0.0,
+            "likes_band": None,
+            "engagement_band": None,
             "band_note": "后台播放数据缺失或为 0，未核算互动率。",
         }
 
-    likes_score, likes_band = _band_score(likes, rubric["likes_score_bands"], "score")
-    engagement_score, engagement_band = _band_score(rate, rubric["engagement_bands"], "score")
-    composite = round(weights["likes"] * likes_score + weights["engagement"] * engagement_score, 1)
+    likes_band = _band(likes, bands)
+    engagement_band = _band(rate, rubric["engagement_bands"])
+    composite = round(
+        weights["likes"] * likes_band["score"] + weights["engagement"] * engagement_band["score"], 1)
 
     return {
         "data_complete": True,
         "engagement_rate": rate,
         "likes": likes,
-        "likes_score": likes_score,
-        "engagement_score": engagement_score,
+        "likes_score": likes_band["score"],
+        "engagement_score": engagement_band["score"],
         "composite": composite,
         "likes_band": likes_band["label"],
         "engagement_band": engagement_band["label"],
+        "tier": likes_band["id"],
+        "tier_label": likes_band["label"],
     }
 
 
-def tier_for(score: float, tiers: list[dict]) -> tuple[str, str]:
-    for tier in tiers:
-        if score >= tier["min"]:
-            return tier["id"], tier["label"]
-    return tiers[-1]["id"], tiers[-1]["label"]
+def _verdict_for(tier: str, rubric: dict) -> str:
+    decision = rubric["decision"]
+    if tier in decision["pass_tiers"]:
+        return "pass"
+    if tier == decision["revise_tier"]:
+        return "revise"
+    return "reject"
 
 
-def review(metrics: dict, platform: str, guard_verdict: str = "pass") -> dict:
+def review(metrics: dict, platform: str, guard_verdict: str = "pass",
+           category: str = "", notes: str = "") -> dict:
     rubric = load_rubric()
     platform = resolve_platform(platform, rubric)
     meta = rubric["platforms"][platform]
-    perf = score_performance(metrics, rubric, platform)
+
+    notes = notes or str(metrics.get("notes") or "")
+    explicit = category or str(metrics.get("category") or "")
+    classification = category_classifier.classify(notes, explicit, rubric)
+    category_key = classification["category"]
+    category_meta = rubric["categories"][category_key]
+
+    perf = score_performance(metrics, rubric, category_key)
 
     blockers: list[str] = []
     suggestions: list[str] = []
@@ -101,46 +122,59 @@ def review(metrics: dict, platform: str, guard_verdict: str = "pass") -> dict:
     if not perf["data_complete"]:
         blockers.append("后台播放/互动数据缺失，无法核算表现档位；请补全后台数据后再审。")
         composite = 0.0
-        tier, tier_label = "C", next(t["label"] for t in rubric["tiers"] if t["id"] == "C")
+        tier, tier_label = "C", category_meta["tiers"][-1]["label"]
         verdict = "reject"
     else:
         composite = perf["composite"]
-        tier, tier_label = tier_for(composite, rubric["tiers"])
-        decision = rubric["decision"]
-        if composite < decision["reject_below"]:
-            verdict = "reject"
-        elif composite < decision["pass_min"]:
-            verdict = "revise"
-        else:
-            verdict = "pass"
+        tier, tier_label = perf["tier"], perf["tier_label"]
+        verdict = _verdict_for(tier, rubric)
 
         target = meta["engagement_target"]
         if perf["engagement_rate"] < target:
             blockers.append(f"互动率 {perf['engagement_rate']}% 低于 {meta['label']}目标 {target}%，结尾与话题引导偏弱。")
-        if perf["likes"] < 100:
-            blockers.append("点赞未过百，起量能力偏弱，需优化开场钩子与点赞引导。")
-        elif perf["likes"] < 1000:
+
+        # Category-specific likes floor: AI 百赞 A; 真人/混合 千赞 A.
+        ai_floor = 100
+        real_floor = 1000
+        floor = ai_floor if category_key == "ai" else real_floor
+        floor_label = "百赞" if category_key == "ai" else "千赞"
+        if perf["likes"] < floor:
+            blockers.append(f"点赞未过{floor_label}（当前 {int(perf['likes'])}），未达{category_meta['label']}通过门槛，需优化开场钩子与点赞引导。")
+        elif category_key in ("real", "mixed") and perf["likes"] < 10000:
+            suggestions.append("点赞已过千但未过万，可强化完播与互动话题，冲击万赞档。")
+        elif category_key == "ai" and perf["likes"] < 1000:
             suggestions.append("点赞已过百但未过千，可强化完播与互动话题，冲击千赞档。")
-        if perf["engagement_rate"] >= target and perf["likes"] >= 1000:
+        if perf["engagement_rate"] >= target and perf["likes"] >= floor:
             suggestions.append("点赞与互动率均达标，保持选题与表达节奏。")
+
+        if category_key == "unknown":
+            blockers.append("视频类别待确认：请结合画面左下角 AI 标签或真人实拍特征复核归类。")
 
     if guard_verdict == "block":
         verdict = "reject"
         blockers.insert(0, "内容命中安全守卫拦截，整条链路不予通过。")
 
+    reported_metrics = {k: metrics.get(k, 0) for k in rubric["metrics"]}
     return {
         "platform": platform,
         "platform_label": meta["label"],
+        "category": category_key,
+        "category_label": classification["category_label"],
+        "classification": {
+            "ai_signals": classification["ai_signals"],
+            "real_signals": classification["real_signals"],
+            "note": classification["note"],
+        },
         "composite": composite,
         "tier": tier,
         "tier_label": tier_label,
         "verdict": verdict,
-        "metrics": {k: metrics.get(k, 0) for k in rubric["metrics"]},
+        "metrics": reported_metrics,
         "breakdown": perf,
         "blockers": blockers,
         "suggestions": suggestions,
         "guard_verdict": guard_verdict,
-        "disclaimer": "表现档位由账号后台真实数据核算，为合规与优化参考，不替代人工最终判断；真实流量还受账号权重、发布时间、素材质量与投流等因素影响。",
+        "disclaimer": "表现档位由账号后台真实数据按类别口径核算，为合规与优化参考，不替代人工最终判断；真实流量还受账号权重、发布时间、素材质量与投流等因素影响。",
     }
 
 
@@ -149,6 +183,8 @@ def _parse_args() -> argparse.Namespace:
     parser.add_argument("--platform", default="generic")
     parser.add_argument("--metrics", default="", help="JSON metrics object")
     parser.add_argument("--metrics-file", help="Path to JSON metrics file")
+    parser.add_argument("--category", default="", help="Explicit category: ai / real / mixed")
+    parser.add_argument("--notes", default="", help="Observation notes for category signals")
     parser.add_argument("--guard-verdict", default="pass", choices=["pass", "review", "block"])
     return parser.parse_args()
 
@@ -161,7 +197,7 @@ def main() -> int:
         metrics = json.loads(args.metrics)
     else:
         metrics = {}
-    result = review(metrics, args.platform, args.guard_verdict)
+    result = review(metrics, args.platform, args.guard_verdict, args.category, args.notes)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
 

@@ -37,6 +37,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "assets" / "pipeline_config.json"
 
+sys.path.insert(0, str(ROOT / "scripts"))
+import category_classifier  # noqa: E402
+
 STAGE_ENGINE = {
     "script": {"kind": "sibling", "skill": "script-reviewer", "module": "review_engine"},
     "image": {"kind": "sibling", "skill": "image-reviewer", "module": "image_review_engine"},
@@ -115,7 +118,8 @@ def _normalize_metrics(raw) -> dict:
     return {}
 
 
-def review_stage(stage: str, payload: str | dict, platform: str, guard_verdict: str) -> dict:
+def review_stage(stage: str, payload: str | dict, platform: str, guard_verdict: str,
+                 category: str = "", notes: str = "") -> dict:
     engine = _load_engine(stage)
     if engine is None:
         return {
@@ -125,7 +129,7 @@ def review_stage(stage: str, payload: str | dict, platform: str, guard_verdict: 
             "note": f"{STAGE_LABEL[stage]}阶段审核技能未安装，无法评分。",
         }
     if stage == "performance":
-        report = engine.review(_normalize_metrics(payload), platform, guard_verdict)
+        report = engine.review(_normalize_metrics(payload), platform, guard_verdict, category, notes)
     else:
         report = engine.review(str(payload or ""), platform, guard_verdict)
     report["available"] = True
@@ -137,7 +141,17 @@ def review_stage(stage: str, payload: str | dict, platform: str, guard_verdict: 
 def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -> dict:
     config = _load_config()
     default_weights = {"script": 0.25, "image": 0.20, "video": 0.20, "performance": 0.35}
-    weights = config.get("stage_weights", default_weights)
+    base_weights = config.get("stage_weights", default_weights)
+
+    category_hint = str(payload.get("category") or "")
+    notes_hint = str(payload.get("notes") or "")
+    classification = category_classifier.classify(notes_hint, category_hint)
+    category_key = classification["category"]
+    category_label = classification["category_label"]
+    profiles = config.get("category_weights", {})
+    profile = profiles.get(category_key, profiles.get("unknown", {}))
+    weights = {k: float(profile.get(k, base_weights.get(k, 1 / 4))) for k in base_weights}
+
     stages = payload.get("stages") or ["script", "image", "video", "performance"]
     texts = payload.get("texts", {})
 
@@ -175,7 +189,7 @@ def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -
                 }
                 continue
 
-        report = review_stage(stage, raw, platform, guard_verdict)
+        report = review_stage(stage, raw, platform, guard_verdict, category_hint, notes_hint)
         reports[stage] = report
         if not report.get("available"):
             missing.append(stage)
@@ -187,6 +201,9 @@ def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -
 
     perf = reports.get("performance")
     perf_authoritative = bool(perf and perf.get("available"))
+    if perf and perf.get("available") and perf.get("category"):
+        category_key = perf["category"]
+        category_label = perf.get("category_label", category_label)
 
     if perf_authoritative:
         composite = float(perf.get("composite", 0))
@@ -225,8 +242,16 @@ def review_pipeline(payload: dict, platform: str, guard_verdict: str = "pass") -
     return {
         "platform": platform,
         "platform_label": platform_label,
+        "category": category_key,
+        "category_label": category_label,
+        "classification": {
+            "ai_signals": classification["ai_signals"],
+            "real_signals": classification["real_signals"],
+            "note": classification["note"],
+        },
         "stages": reports,
         "weights": {k: v for k, v in weights.items() if k in stages},
+        "category_weights": weights,
         "missing": missing,
         "composite": composite,
         "tier": tier,
@@ -249,6 +274,8 @@ def _parse_args() -> argparse.Namespace:
     parser.add_argument("--image", default="")
     parser.add_argument("--video", default="")
     parser.add_argument("--performance", default="", help="JSON metrics object")
+    parser.add_argument("--category", default="", help="Explicit category: ai / real / mixed")
+    parser.add_argument("--notes", default="", help="Observation notes for category signals")
     parser.add_argument("--payload", help="JSON payload file with texts/stages")
     parser.add_argument("--guard-verdict", default="pass",
                         choices=["pass", "review", "block"])
@@ -264,6 +291,8 @@ def main() -> int:
                   if args.stage == "chain" else [args.stage])
         payload = {
             "stages": stages,
+            "category": args.category,
+            "notes": args.notes,
             "texts": {
                 "script": args.script, "image": args.image, "video": args.video,
                 "performance": args.performance,

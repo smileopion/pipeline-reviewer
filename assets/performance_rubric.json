@@ -1,18 +1,63 @@
 {
-  "version": "1.0.0",
-  "description": "平台真实表现审核口径：以账号后台实际数据为准，点赞为主、播放与互动为辅；内容六维分仅作诊断建议，不覆盖数据档位。",
+  "version": "1.1.0",
+  "description": "平台真实表现审核口径：以账号后台实际数据为准，点赞为主、播放与互动为辅；内容六维分仅作诊断建议，不覆盖数据档位。视频先分 AI / 真人 / 混合类别，各类别独立点赞档位与权重。",
   "metrics": ["plays", "likes", "comments", "favorites", "shares", "danmaku"],
   "engagement": {
     "formula": "(likes + comments + favorites + shares + danmaku) / plays * 100",
     "note": "播放量为分母；未提供的互动项按 0 计；播放为 0 或缺失时不核算互动率。"
   },
   "score_weights": {"likes": 0.6, "engagement": 0.4},
-  "likes_score_bands": [
-    {"min": 1000, "score": 95, "tier": "S", "label": "千赞以上，高潜流量档"},
-    {"min": 100, "score": 80, "tier": "A", "label": "百赞以上，稳定可推档"},
-    {"min": 10, "score": 60, "tier": "B", "label": "十赞至百赞，观察待优化档"},
-    {"min": 0, "score": 40, "tier": "C", "label": "十赞以下，低量风险档"}
-  ],
+  "categories": {
+    "ai": {
+      "label": "AI 视频",
+      "description": "AI 生成视频：画面左下角带 AI 生成标签，或数字人 / 虚拟人 / AI 绘图 / 模型合成 / 动画生成。",
+      "tiers": [
+        {"id": "S", "min": 1000, "score": 95, "label": "AI 千赞以上，高潜流量档"},
+        {"id": "A", "min": 100, "score": 80, "label": "AI 百赞以上，稳定可推档"},
+        {"id": "B", "min": 10, "score": 60, "label": "AI 十至百赞，观察待优化档"},
+        {"id": "C", "min": 0, "score": 40, "label": "AI 十赞以下，低量风险档"}
+      ]
+    },
+    "real": {
+      "label": "真人视频",
+      "description": "真人实拍视频：真人出镜、实景拍摄、真人驾驶 / 车主实测等真实拍摄内容。",
+      "tiers": [
+        {"id": "S+", "min": 100000, "score": 100, "label": "真人十万赞以上，爆款档"},
+        {"id": "S", "min": 10000, "score": 95, "label": "真人万赞以上，优质档"},
+        {"id": "A", "min": 1000, "score": 80, "label": "真人千赞以上，稳定可推档"},
+        {"id": "B", "min": 100, "score": 60, "label": "真人百至千赞，观察待优化档"},
+        {"id": "C", "min": 0, "score": 40, "label": "真人百赞以下，低量风险档"}
+      ]
+    },
+    "mixed": {
+      "label": "AI+真人混合",
+      "description": "AI 生成与真人实拍同框 / 结合的混合内容；档位口径对齐真人视频。",
+      "tiers": [
+        {"id": "S+", "min": 100000, "score": 100, "label": "混合十万赞以上，爆款档"},
+        {"id": "S", "min": 10000, "score": 95, "label": "混合万赞以上，优质档"},
+        {"id": "A", "min": 1000, "score": 80, "label": "混合千赞以上，稳定可推档"},
+        {"id": "B", "min": 100, "score": 60, "label": "混合百至千赞，观察待优化档"},
+        {"id": "C", "min": 0, "score": 40, "label": "混合百赞以下，低量风险档"}
+      ]
+    },
+    "unknown": {
+      "label": "类别待确认",
+      "description": "AI / 真人信号不足，需结合画面复核归类。",
+      "tiers": [
+        {"id": "B", "min": 0, "score": 60, "label": "类别待确认，暂按观察档处理"}
+      ]
+    }
+  },
+  "category_signals": {
+    "ai": [
+      "AI生成", "AI 生成", "人工智能生成", "数字人", "虚拟人", "AI绘图", "AI 绘图",
+      "模型生成", "合成视频", "动画生成", "AI视频", "虚拟形象", "AI 合成", "AI数字人"
+    ],
+    "real": [
+      "真人出镜", "实拍", "实景拍摄", "真人驾驶", "车主实拍", "真人拍摄", "现场实拍",
+      "真人实测", "真实车主", "真人出镜拍摄", "真人实拍"
+    ]
+  },
   "engagement_bands": [
     {"min": 8, "score": 95, "label": "互动率 ≥8%，互动充分"},
     {"min": 5, "score": 82, "label": "互动率 5%–8%，互动良好"},
@@ -20,27 +65,32 @@
     {"min": 0, "score": 45, "label": "互动率 <2%，互动偏弱"}
   ],
   "tiers": [
+    {"id": "S+", "min": 100, "label": "S+ 档（爆款，可交付）"},
     {"id": "S", "min": 85, "label": "S 档（优质，可交付）"},
     {"id": "A", "min": 70, "label": "A 档（达标，可交付）"},
     {"id": "B", "min": 55, "label": "B 档（可修改后过）"},
     {"id": "C", "min": 0, "label": "C 档（打回重做）"}
   ],
-  "decision": {"pass_min": 70, "revise_min": 55, "reject_below": 55},
+  "decision": {
+    "pass_tiers": ["S+", "S", "A"],
+    "revise_tier": "B",
+    "reject_tier": "C"
+  },
   "platforms": {
     "douyin": {
       "label": "抖音",
       "engagement_target": 5,
-      "note": "强钩子与完播优先；点赞门槛按通用千赞/百赞口径，互动率目标 ≥5%。"
+      "note": "强钩子与完播优先；类别档位按 AI / 真人分别口径，互动率目标 ≥5%。"
     },
     "kuaishou": {
       "label": "快手",
       "engagement_target": 5,
-      "note": "老铁信任与私域互动优先；点赞、评论与粉丝粘性权重高，互动率目标 ≥5%。"
+      "note": "老铁信任与私域互动优先；评论与粉丝粘性权重高，互动率目标 ≥5%。"
     },
     "dongchedi": {
       "label": "懂车帝",
       "engagement_target": 4,
-      "note": "垂类专业度优先；车型、保养、故障、油耗等垂类讨论带动收藏与评论，互动率目标 ≥4%。"
+      "note": "垂类专业度优先；车型、保养、故障、油耗等讨论带动收藏与评论，互动率目标 ≥4%。"
     },
     "bilibili": {
       "label": "B站",
@@ -60,10 +110,17 @@
     "b站": "bilibili", "哔哩哔哩": "bilibili", "bilibili": "bilibili",
     "通用": "generic", "generic": "generic", "other": "generic"
   },
+  "category_aliases": {
+    "ai": "ai", "ai视频": "ai", "ai 视频": "ai", "人工智能": "ai", "数字人": "ai",
+    "real": "real", "真人": "real", "真人视频": "real", "实拍": "real",
+    "mixed": "mixed", "混合": "mixed", "ai+真人": "mixed", "ai加真人": "mixed"
+  },
   "rules": [
-    "档位以账号后台真实数据为准：点赞千赞以上 S，百赞以上 A；互动率作为辅证在同档内调整综合分。",
-    "综合表现分 = 0.6 × 点赞分 + 0.4 × 互动率分；再按 S/A/B/C 档位区间映射。",
+    "视频先分 AI / 真人 / 混合三类，各类别独立点赞档位与权重，不混档比较。",
+    "AI 视频：百赞以上 A；真人视频：千赞以上 A、万赞以上 S、十万赞以上 S+；混合对齐真人口径。",
+    "综合表现分 = 0.6 × 点赞分 + 0.4 × 互动率分；点赞档位决定类别内档位，互动率在同档内调整综合分。",
     "后台数据缺失或播放为 0 时，不臆造数值，标记数据不足并按最低档处理。",
+    "AI / 真人信号同时出现判混合；信号不足判类别待确认，需结合画面复核，不自造归类。",
     "内容六维评分只作诊断与改进建议，不得反向拔高或压低真实数据档位。",
     "真实流量还受账号权重、发布时间、素材质量、投流等脚本外因素影响；本结论为参考，不替代人工最终判断。"
   ]

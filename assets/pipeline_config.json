@@ -13,6 +13,36 @@
     "video": 0.20,
     "performance": 0.35
   },
+  "category_weights": {
+    "ai": {
+      "script": 0.28,
+      "image": 0.22,
+      "video": 0.15,
+      "performance": 0.35,
+      "note": "AI 视频：脚本与封面权重偏高，成片工艺权重偏低。"
+    },
+    "real": {
+      "script": 0.20,
+      "image": 0.18,
+      "video": 0.27,
+      "performance": 0.35,
+      "note": "真人视频：成片实拍表现力权重偏高。"
+    },
+    "mixed": {
+      "script": 0.23,
+      "image": 0.20,
+      "video": 0.22,
+      "performance": 0.35,
+      "note": "AI+真人混合：均衡权重。"
+    },
+    "unknown": {
+      "script": 0.25,
+      "image": 0.20,
+      "video": 0.20,
+      "performance": 0.35,
+      "note": "类别待确认：沿用默认权重。"
+    }
+  },
   "data_first": true,
   "decision": {
     "pass_min": 70,
