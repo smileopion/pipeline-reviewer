@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T12:59:46+08:00",
+  "updated_at": "2026-12-18T13:37:49+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -344,10 +344,552 @@
         "first_seen": "2026-12-18T12:59:46+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "海外车评/老外反应搬运",
+        "type": "topic",
+        "platforms": [],
+        "note": "B站本轮多条高播放集中在海外博主评中国车",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "极限实测与挑战",
+        "type": "topic",
+        "platforms": [],
+        "note": "刹车/操控/结构拆解类实测挑战",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "深度体验报告与槽点罗列",
+        "type": "topic",
+        "platforms": [],
+        "note": "多维度体验+网上没人说的缺点",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ],
-    "script_types": [],
-    "visual_language": []
+    "script_types": [
+      {
+        "term": "海外反应搬运型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 14 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "体验报告型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 3 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情故事型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 3 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "知识科普型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 2 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "测评锐评型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 2 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "改装修复型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情警示型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "极限实测挑战型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "教程陪练型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "资讯盘点型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "生活vlog型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "纪实实拍型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "试驾体验型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情vlog型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "旅行试驾型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "拆解实测型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "场景体验型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情活动型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "极限实测型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "导购推荐型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "实测体验型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "跨品类海外评论型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "观点评论型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "海外观察型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "话题评论型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "跨品类开箱型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "体验对照型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "对比评论型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "跨品类形象改造型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      }
+    ],
+    "visual_language": [
+      {
+        "term": "原片/素材剪辑+字幕+反应或解说镜头",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 21 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "high",
+        "stale": false
+      },
+      {
+        "term": "到店实拍：车外环绕中景+车内内饰特写+口播穿插",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "修复步骤特写+前后对比+延时剪辑",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "现场跟拍+多机位剪辑+章节分段",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "事故案例讲述+资料画面+情绪口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车内第一视角+刹车过程跟拍+数据特写",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车外跟拍+车内视角+要点字幕",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车型混剪+口播+画面快切",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "部件特写+原理讲解+资料画面",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "骑行第一视角+路景随拍+口播感慨",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多场景体验+槽点罗列+细节特写",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车型实拍+锐评口播+历史资料",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情跟拍+人物对话+冲突剪辑",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "资料画面+原理分析+口播解读",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "赛道跟拍+第一视角+训练画面",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "上车试驾第一视角+性能体验+口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "提车现场+人物对话+情绪演绎",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "长途中景+路景航拍+人物口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车身拆解特写+结构讲解+对比镜头",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多场景实拍+空间细节+体验口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "车型实拍+优缺点口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "多维度实测+槽点特写+数据字幕",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "现场互动+人物对话+车辆画面",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "实测项目跟拍+数据特写+口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "交易现场+人物对话+冲突叙述",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "家庭场景+空间展示+推荐口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "实测跟拍+细节特写+客观口播",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "原片剪辑+双语字幕+反应镜头切镜",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      }
+    ]
   },
   "platforms": {
     "douyin": {
@@ -599,7 +1141,125 @@
           "stale": false
         }
       ],
-      "script_types": [],
+      "script_types": [
+        {
+          "term": "体验报告型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 2 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情故事型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 2 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "知识科普型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 2 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "改装修复型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情警示型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "极限实测挑战型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "教程陪练型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "资讯盘点型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "生活vlog型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "测评锐评型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "纪实实拍型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "试驾体验型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情vlog型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
       "visual_language": []
     },
     "kuaishou": {
@@ -642,7 +1302,98 @@
           "stale": false
         }
       ],
-      "script_types": [],
+      "script_types": [
+        {
+          "term": "旅行试驾型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "拆解实测型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "场景体验型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "测评锐评型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "体验报告型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情活动型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "极限实测型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧情故事型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "导购推荐型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "实测体验型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
       "visual_language": []
     },
     "bilibili": {
@@ -659,7 +1410,89 @@
         }
       ],
       "topics": [],
-      "script_types": [],
+      "script_types": [
+        {
+          "term": "海外反应搬运型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 14 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "high",
+          "stale": false
+        },
+        {
+          "term": "跨品类海外评论型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "观点评论型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "海外观察型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "话题评论型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "跨品类开箱型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "体验对照型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "对比评论型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "跨品类形象改造型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T13:37:49+08:00",
+          "strength": "medium",
+          "stale": false
+        }
+      ],
       "visual_language": []
     }
   }
