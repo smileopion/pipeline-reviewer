@@ -40,6 +40,9 @@ WRITABLE = {
     "references/feedback-loop.md",
     "references/performance-engagement.md",
     "references/s-tier-conditions.md",
+    "references/daily-data-cycle.md",
+    "assets/trends.json",
+    "assets/standards.json",
 }
 LOCKED_GLOBS = ("scripts/", "../dialogue-defense-guard/")
 

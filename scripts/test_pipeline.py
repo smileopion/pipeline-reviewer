@@ -21,6 +21,8 @@ Run:
 import json
 import subprocess
 import sys
+import tempfile
+import types
 import unittest
 from pathlib import Path
 
@@ -32,6 +34,7 @@ import pipeline_review  # noqa: E402
 import route_stage  # noqa: E402
 import performance_engine  # noqa: E402
 import category_classifier  # noqa: E402
+import daily_review  # noqa: E402
 
 
 GOOD_SCRIPT = (
@@ -340,8 +343,82 @@ class TestFeedbackAndSelfUpdateCLI(unittest.TestCase):
         data = json.loads(proc.stdout)
         self.assertEqual(data["writable_targets"], sorted(
             ["references/audit-playbook.md", "references/feedback-loop.md",
-             "references/performance-engagement.md", "references/s-tier-conditions.md"]))
+             "references/performance-engagement.md", "references/s-tier-conditions.md",
+             "references/daily-data-cycle.md", "assets/trends.json",
+             "assets/standards.json"]))
         self.assertIn("../dialogue-defense-guard/", data["locked_targets"])
+
+
+class TestDailyCycle(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        daily_review.FEEDBACK_DIR = self.tmp
+        daily_review.TRENDS_PATH = self.tmp / "trends.json"
+        daily_review.STANDARDS_PATH = self.tmp / "standards.json"
+        daily_review.LOG_PATH = self.tmp / "feedback-log.jsonl"
+
+    def test_benchmark_sample_ai_s(self):
+        sample = {
+            "platform": "douyin", "category": "ai", "author": "同行号",
+            "title": "对标 AI 车评",
+            "metrics": {"plays": 12000, "likes": 1200, "comments": 80,
+                        "favorites": 50, "shares": 20, "danmaku": 0},
+            "notes": "AI 生成，数字人口播",
+        }
+        result = daily_review.evaluate_sample(sample)
+        self.assertEqual(result["source"], "benchmark_public")
+        self.assertEqual(result["category"], "ai")
+        self.assertEqual(result["tier"], "S")
+        self.assertEqual(result["verdict"], "pass")
+
+    def test_collect_archives_snapshot_and_log(self):
+        samples = {"date": "2026-12-18", "samples": [
+            {"platform": "douyin", "category": "ai", "title": "热门 AI",
+             "metrics": {"plays": 12000, "likes": 1200, "comments": 80,
+                         "favorites": 50, "shares": 20, "danmaku": 0},
+             "notes": "AI 生成"},
+            {"platform": "dongchedi", "category": "real", "title": "低量真人",
+             "metrics": {"plays": 5000, "likes": 30, "comments": 8,
+                         "favorites": 4, "shares": 2, "danmaku": 1},
+             "notes": "真人实拍"},
+        ]}
+        sample_file = self.tmp / "samples.json"
+        sample_file.write_text(json.dumps(samples, ensure_ascii=False), encoding="utf-8")
+        args = types.SimpleNamespace(samples=str(sample_file))
+        daily_review.cmd_collect(args)
+        snapshot = self.tmp / "daily-2026-12-18.json"
+        self.assertTrue(snapshot.exists())
+        data = json.loads(snapshot.read_text(encoding="utf-8"))
+        self.assertEqual(data["source"], "benchmark_public")
+        self.assertEqual(data["sample_count"], 2)
+        self.assertEqual(data["tier_counts"]["S"], 1)
+        self.assertEqual(data["tier_counts"]["C"], 1)
+        self.assertTrue(daily_review.LOG_PATH.exists())
+        standards = json.loads(daily_review.STANDARDS_PATH.read_text(encoding="utf-8"))
+        self.assertTrue(standards["updated_at"])
+        self.assertTrue(standards["dimensions"]["script"]["avoid"] or
+                        standards["dimensions"]["script"]["do_more"])
+
+    def test_refresh_trends_merge_and_digest(self):
+        trends = {
+            "global": {"memes": [{"term": "试驾整活", "type": "meme",
+                                  "note": "开场前后对比"}],
+                       "topics": []},
+            "platforms": {"douyin": {"topics": [{"term": "冬季用车", "type": "topic"}]}}
+        }
+        trends_file = self.tmp / "trends_input.json"
+        trends_file.write_text(json.dumps(trends, ensure_ascii=False), encoding="utf-8")
+        daily_review.cmd_refresh_trends(types.SimpleNamespace(trends=str(trends_file)))
+        # Capture stdout digest
+        import io
+        from contextlib import redirect_stdout
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            daily_review.cmd_digest(types.SimpleNamespace())
+        digest = json.loads(buf.getvalue())
+        terms = [e["term"] for e in digest["active_trends"]["global"]]
+        self.assertIn("试驾整活", terms)
+        self.assertTrue(digest["trends_updated_at"])
 
 
 if __name__ == "__main__":

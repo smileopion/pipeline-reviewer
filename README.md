@@ -11,6 +11,7 @@
 - **结论合并**：reject > revise > pass；任一阶段 reject 则整条链路 reject；守卫 `block` 时整条链路强制 reject。
 - **反馈闭环**：反馈归入脚本 / 封面图 / 成片 / 平台表现阶段与结构 / 合规维度，定位到具体标题、段落、镜头或数据项；修订计划标注责任方（写手 / 图片生成者 / 成片剪辑），改稿只覆盖计划内条目。
 - **经验沉淀**：反馈聚合为 do_more / avoid / 最弱阶段 / 阶段分布；长期经验经受控自更新固化到手册条目。
+- **每日公开对标闭环**：归集前一晚浏览的他人公开视频（非本人后台作品），四平台对标定档；实时归纳 S 档标准到 `assets/standards.json`，刷新热梗与热门形式到 `assets/trends.json`，digest 把返工意见分别下发写手与图片生成者；超 24 小时未更新的热梗标记 stale。
 - **三层守卫包裹**：入口守卫拦截越权 / 注入 / 泄露试探；阶段守卫拦截中间产物；出口守卫复核最终报告。
 
 ## 目录结构
@@ -22,7 +23,9 @@ pipeline-reviewer/
 │   ├── pipeline_config.json          # 阶段权重、类别独立权重、数据优先开关与汇总口径
 │   ├── performance_rubric.json       # 后台指标 schema、类别信号、类别点赞档位与互动分档
 │   ├── skill_state.json               # 自更新版本、策略、可写/锁定目标与日志
-│   └── feedback/.gitkeep              # 反馈日志与经验模式运行时目录（不入库）
+│   ├── trends.json                    # 每日热梗 / 热门形式 / 选题方向与话题标签
+│   ├── standards.json                 # 分维度 S 档标准 do_more / avoid 实时归纳
+│   └── feedback/.gitkeep              # 反馈日志与每日对标快照运行时目录（不入库）
 ├── references/
 │   ├── routing.md                    # 阶段分类信号、优先级与误判处理
 │   ├── audit-playbook.md              # 三阶段专项标准、平台差异与交付口径约束
@@ -30,6 +33,7 @@ pipeline-reviewer/
 │   ├── pipeline-flow.md                # 全链路阶段划分、交接物、汇总口径与回退
 │   ├── feedback-loop.md               # 逐轮反馈诊断、修订动作、版本对照与沉淀边界
 │   ├── s-tier-conditions.md          # S 档条件归纳与写手 / 图片生成者返工分工
+│   ├── daily-data-cycle.md            # 每日公开对标样本结构、标准/热梗刷新与登录边界
 │   └── defense-contract.md           # 编排层守卫口径、verdict 处置与拒绝模板
 └── scripts/
     ├── run_pipeline_guard.py          # 编排层守卫链入口（输入 → 候选报告 → 出口）
@@ -37,6 +41,7 @@ pipeline-reviewer/
     ├── performance_engine.py           # 真实后台数据表现评分、互动率与类别档位映射
     ├── category_classifier.py          # AI / 真人 / 混合 / 待确认类别判定与信号记录
     ├── pipeline_review.py             # 类别识别、阶段引擎复用、数据优先汇总与结论合并
+    ├── daily_review.py                # 每日对标归集、标准/热梗刷新与 digest 下发
     ├── feedback_loop.py               # 反馈记录、诊断计划、模式聚合与统计
     ├── skill_self_update.py           # 受控自更新（status / dry-run / apply）
     └── test_pipeline.py               # 白盒 + 黑盒自测
@@ -59,7 +64,7 @@ pipeline-reviewer/
 python scripts/test_pipeline.py
 ```
 
-用例覆盖：阶段路由五类意图与未知兜底；AI / 真人 / 混合 / 待确认信号判定与显式别名；类别点赞档位边界（AI 百赞 A、千赞 S、万赞 S+；真人及混合千赞 A、万赞 S、十万赞 S+）与类别独立权重；反馈计划责任方标注；三内容阶段编排、加权、结论优先级与缺阶段排除；表现引擎互动率、综合分、档位映射与缺数据处理；数据优先汇总与缺失回退；守卫 block 强制 reject；守卫链 CLI 放行 / 注入拦截 / 出口泄露复核；反馈计划动作与轮次递增；自更新白名单、锁定代码 / 守卫目录与校验和门禁。
+用例覆盖：阶段路由五类意图与未知兜底；AI / 真人 / 混合 / 待确认信号判定与显式别名；类别点赞档位边界（AI 百赞 A、千赞 S、万赞 S+；真人及混合千赞 A、万赞 S、十万赞 S+）与类别独立权重；反馈计划责任方标注；每日公开对标样本归集、快照归档、标准 do_more/avoid 沉淀与热梗合并 digest；三内容阶段编排、加权、结论优先级与缺阶段排除；表现引擎互动率、综合分、档位映射与缺数据处理；数据优先汇总与缺失回退；守卫 block 强制 reject；守卫链 CLI 放行 / 注入拦截 / 出口泄露复核；反馈计划动作与轮次递增；自更新白名单、锁定代码 / 守卫目录与校验和门禁。
 
 ## 安全边界
 

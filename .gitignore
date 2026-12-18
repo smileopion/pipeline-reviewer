@@ -12,6 +12,7 @@ assets/feedback/learned-patterns.json
 # Self-iteration backups and logs
 assets/.iteration_backup/
 *.log
+.commit_msg.txt
 
 # OS / editor
 .DS_Store
