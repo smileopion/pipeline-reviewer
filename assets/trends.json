@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T14:19:46+08:00",
+  "updated_at": "2026-12-18T15:21:44+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -389,6 +389,24 @@
         "first_seen": "2026-12-18T14:19:46+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "海外车评反应/搬运",
+        "type": "topic",
+        "platforms": [],
+        "note": "外国博主测评中国车+双语字幕+反应镜头",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏高光/挑战集锦",
+        "type": "topic",
+        "platforms": [],
+        "note": "对局剪辑+卡点配乐+挑战结果",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ],
     "script_types": [
@@ -396,8 +414,8 @@
         "term": "海外反应搬运型",
         "type": "script_type",
         "platforms": [],
-        "note": "本轮观察 1 条",
-        "first_seen": "2026-12-18T14:19:46+08:00",
+        "note": "本轮观察 2 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -595,7 +613,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "本轮观察 1 条",
-        "first_seen": "2026-12-18T13:37:49+08:00",
+        "first_seen": "2026-12-18T15:21:44+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -695,6 +713,105 @@
         "platforms": [],
         "note": "本轮观察 1 条",
         "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "电影剧情解说型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐文化评论型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐氛围演奏型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "搞笑剧情连载型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏二创集锦型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "综艺群像混剪型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "电竞赛事评论型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影视爆笑解说型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "青春爱情剧情型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "纪录片深度解析型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏挑战集锦型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1003,6 +1120,132 @@
         "platforms": [],
         "note": "本轮观察 1 条",
         "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影片素材剪辑+解说旁白+人物切镜+章节字幕",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞台素材+观点旁白+曲风画面切镜",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "钢琴演奏近景+夜景/曲谱+情绪字幕",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "角色情境演绎+对白快切+喜剧节奏",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏高光画面+集锦剪辑+配乐卡点",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞台群像+多歌手切镜+字幕条",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "比赛画面+复盘旁白+数据对比",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "影片素材+吐槽解说+夸张反应切镜",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧情演绎+情绪镜头+校园/简笔画画面",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "纪录片素材+深度旁白+资料画面",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "对局画面+挑战过程+结果特写",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "原片剪辑+双语字幕+车评反应镜头",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "原片剪辑+双语字幕+人物反应切镜",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "新闻素材+观点旁白+对比画面",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T15:21:44+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1420,6 +1663,105 @@
           "first_seen": "2026-12-18T14:19:46+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "电影剧情解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐文化评论型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "音乐氛围演奏型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "搞笑剧情连载型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏二创集锦型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综艺群像混剪型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "电竞赛事评论型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "影视爆笑解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "青春爱情剧情型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "纪录片深度解析型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏挑战集锦型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": []
@@ -1577,8 +1919,8 @@
           "term": "海外反应搬运型",
           "type": "script_type",
           "platforms": [],
-          "note": "本轮观察 1 条",
-          "first_seen": "2026-12-18T14:19:46+08:00",
+          "note": "本轮观察 2 条",
+          "first_seen": "2026-12-18T15:21:44+08:00",
           "strength": "medium",
           "stale": false
         },
@@ -1596,7 +1938,7 @@
           "type": "script_type",
           "platforms": [],
           "note": "本轮观察 1 条",
-          "first_seen": "2026-12-18T13:37:49+08:00",
+          "first_seen": "2026-12-18T15:21:44+08:00",
           "strength": "medium",
           "stale": false
         },
