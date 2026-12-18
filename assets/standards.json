@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-19T03:23:55+08:00",
+  "updated_at": "2026-12-19T04:25:13+08:00",
   "description": "从每日公开对标样本中实时归纳的视频审核标准：高表现样本的共性做法（do_more）与低量样本的失分点（avoid），按写手 / 图片生成者 / 成片维度沉淀。样本积累后再经受控自更新固化到 references/s-tier-conditions.md。",
   "dimensions": {
     "script": {
