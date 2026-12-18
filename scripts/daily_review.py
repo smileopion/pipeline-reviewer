@@ -112,7 +112,8 @@ def _merge_terms(target: list, items: list[str]) -> list:
 
 
 def _owner_buckets() -> dict:
-    return {"writer": [], "image_generator": [], "editor": []}
+    return {o: {"blockers": [], "suggestions": []}
+            for o in ("writer", "image_generator", "editor")}
 
 
 def _map_gap_to_owner(blocker: str) -> str:
@@ -147,9 +148,9 @@ def evaluate_sample(sample: dict) -> dict:
 
     buckets = _owner_buckets()
     for b in report.get("blockers", []):
-        buckets[_map_gap_to_owner(b)].append(b)
+        buckets[_map_gap_to_owner(b)]["blockers"].append(b)
     for s in report.get("suggestions", []):
-        buckets[_map_gap_to_owner(s)].append(s)
+        buckets[_map_gap_to_owner(s)]["suggestions"].append(s)
 
     if chain:
         for stage, stage_report in chain.get("stages", {}).items():
@@ -159,9 +160,11 @@ def evaluate_sample(sample: dict) -> dict:
                          "video": "editor"}.get(stage)
             if owner_key:
                 for b in stage_report.get("blockers", []):
-                    buckets[owner_key].append(f"【{stage_report.get('stage_label', stage)}】{b}")
+                    buckets[owner_key]["blockers"].append(
+                        f"【{stage_report.get('stage_label', stage)}】{b}")
                 for s in stage_report.get("suggestions", []):
-                    buckets[owner_key].append(f"【{stage_report.get('stage_label', stage)}】{s}")
+                    buckets[owner_key]["suggestions"].append(
+                        f"【{stage_report.get('stage_label', stage)}】{s}")
 
     return {
         "source": "benchmark_public",
@@ -187,15 +190,19 @@ def evaluate_sample(sample: dict) -> dict:
 def _refresh_standards(results: list[dict]) -> dict:
     standards = _load_standards()
     for result in results:
-        bucket = "do_more" if result["tier"] in ("S+", "S") else "avoid"
-        if result["verdict"] == "reject":
-            bucket = "avoid"
-        for owner, items in result["owner_actions"].items():
+        high = result["tier"] in ("S+", "S") and result["verdict"] != "reject"
+        for owner, parts in result["owner_actions"].items():
             dimension = OWNER_TO_DIMENSION.get(owner)
             if not dimension:
                 continue
-            standards["dimensions"][dimension][bucket] = _merge_terms(
-                standards["dimensions"][dimension].get(bucket, []), items)
+            # 硬伤 / 失分点无论样本档位都进 avoid；可延续优点按档位入 do_more/avoid。
+            standards["dimensions"][dimension]["avoid"] = _merge_terms(
+                standards["dimensions"][dimension].get("avoid", []),
+                parts["blockers"])
+            suggestion_bucket = "do_more" if high else "avoid"
+            standards["dimensions"][dimension][suggestion_bucket] = _merge_terms(
+                standards["dimensions"][dimension].get(suggestion_bucket, []),
+                parts["suggestions"])
     standards["updated_at"] = _now()
     _save_standards(standards)
     return standards
@@ -215,17 +222,19 @@ def cmd_collect(args: argparse.Namespace) -> int:
     for r in results:
         counts[r["tier"]] = counts.get(r["tier"], 0) + 1
         verdicts[r["verdict"]] = verdicts.get(r["verdict"], 0) + 1
-        for owner, items in r["owner_actions"].items():
-            owner_actions[owner].extend(items)
+        for owner, parts in r["owner_actions"].items():
+            owner_actions[owner]["blockers"].extend(parts["blockers"])
+            owner_actions[owner]["suggestions"].extend(parts["suggestions"])
 
-    # Deduplicate owner actions while keeping order.
-    for owner, items in owner_actions.items():
-        seen, dedup = set(), []
-        for item in items:
-            if item not in seen:
-                seen.add(item)
-                dedup.append(item)
-        owner_actions[owner] = dedup
+    # Deduplicate owner actions while keeping order, blockers and suggestions apart.
+    for owner, parts in owner_actions.items():
+        for kind in ("blockers", "suggestions"):
+            seen, dedup = set(), []
+            for item in parts[kind]:
+                if item not in seen:
+                    seen.add(item)
+                    dedup.append(item)
+            parts[kind] = dedup
 
     standards = _refresh_standards(results)
 
@@ -252,8 +261,12 @@ def cmd_collect(args: argparse.Namespace) -> int:
                 "stage": "performance", "platform": r["platform"],
                 "rating": {"S+": 5, "S": 5, "A": 4, "B": 3, "C": 2}.get(r["tier"], 3),
                 "dims": {"performance": r["composite"]},
-                "worked": "", "failed": "; ".join(r["owner_actions"]["writer"] +
-                                                  r["owner_actions"]["image_generator"]),
+                "worked": "",
+                "failed": "; ".join(
+                    r["owner_actions"]["writer"]["blockers"] +
+                    r["owner_actions"]["writer"]["suggestions"] +
+                    r["owner_actions"]["image_generator"]["blockers"] +
+                    r["owner_actions"]["image_generator"]["suggestions"]),
                 "fix": "", "note": f"{r['category_label']} {r['tier_label']}",
             }
             f.write(json.dumps(entry, ensure_ascii=False) + "\n")

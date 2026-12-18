@@ -399,6 +399,19 @@ class TestDailyCycle(unittest.TestCase):
         self.assertTrue(standards["dimensions"]["script"]["avoid"] or
                         standards["dimensions"]["script"]["do_more"])
 
+    def test_blocker_always_lands_avoid(self):
+        high = {"tier": "S+", "verdict": "pass", "owner_actions": {
+            "writer": {"blockers": ["钩子仍偏慢，前3秒未点题"],
+                       "suggestions": ["开场痛点前置"]},
+            "image_generator": {"blockers": [], "suggestions": []},
+            "editor": {"blockers": [], "suggestions": []}}}
+        standards = daily_review._refresh_standards([high])
+        self.assertIn("钩子仍偏慢，前3秒未点题",
+                      standards["dimensions"]["script"]["avoid"])
+        self.assertNotIn("钩子仍偏慢，前3秒未点题",
+                         standards["dimensions"]["script"]["do_more"])
+        self.assertIn("开场痛点前置", standards["dimensions"]["script"]["do_more"])
+
     def test_refresh_trends_merge_and_digest(self):
         trends = {
             "global": {"memes": [{"term": "试驾整活", "type": "meme",

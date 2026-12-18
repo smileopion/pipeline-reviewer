@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "policy": {
     "network_enabled": false,
     "require_checksum": true,
@@ -34,6 +34,11 @@
       "version": "1.3.0",
       "date": "2026-12-18",
       "change": "新增每日公开对标样本归集、S 档共性归纳与热梗趋势存储；样本来自晚间浏览的他人公开视频；每日定时任务将意见按责任方下发写手与图片生成者。"
+    },
+    {
+      "version": "1.3.1",
+      "date": "2026-12-18",
+      "change": "修正标准沉淀归类：硬伤/失分点无论样本档位一律进 avoid，可延续优点按档位入 do_more；blockers 与 suggestions 分桶聚合，补回归用例。"
     }
   ]
 }
