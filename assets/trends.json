@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T13:37:49+08:00",
+  "updated_at": "2026-12-18T14:19:46+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -371,6 +371,24 @@
         "first_seen": "2026-12-18T13:37:49+08:00",
         "strength": "medium",
         "stale": false
+      },
+      {
+        "term": "音综/舞台人物命运叙事",
+        "type": "topic",
+        "platforms": [],
+        "note": "以选手经历与情绪反转做开场钩子",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏/剧情合集分集连载",
+        "type": "topic",
+        "platforms": [],
+        "note": "分集编号+角色对白形成追更",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
       }
     ],
     "script_types": [
@@ -378,9 +396,9 @@
         "term": "海外反应搬运型",
         "type": "script_type",
         "platforms": [],
-        "note": "本轮观察 14 条",
-        "first_seen": "2026-12-18T13:37:49+08:00",
-        "strength": "high",
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
         "stale": false
       },
       {
@@ -632,6 +650,51 @@
         "platforms": [],
         "note": "本轮观察 1 条",
         "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音综剧情解说型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "人物情感纪实型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏剧情合集型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞蹈氛围混剪型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "综艺怀旧解说型",
+        "type": "script_type",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -886,6 +949,60 @@
         "platforms": [],
         "note": "本轮观察 1 条",
         "first_seen": "2026-12-18T13:37:49+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "节目素材剪辑+章节要点字幕+人物反应镜头切镜",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "主播画面+文字口播+情绪特写镜头",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏建模画面+分集叙事+角色对白穿插",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "舞蹈跟拍+音乐节拍剪辑+手持运镜",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "综艺素材+怀旧叙述旁白+人物切镜",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "原片剪辑+双语字幕+车内外反应镜头",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "本轮观察 1 条",
+        "first_seen": "2026-12-18T14:19:46+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1258,6 +1375,51 @@
           "first_seen": "2026-12-18T13:37:49+08:00",
           "strength": "medium",
           "stale": false
+        },
+        {
+          "term": "音综剧情解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T14:19:46+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "人物情感纪实型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T14:19:46+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "游戏剧情合集型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T14:19:46+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "舞蹈氛围混剪型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T14:19:46+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "综艺怀旧解说型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T14:19:46+08:00",
+          "strength": "medium",
+          "stale": false
         }
       ],
       "visual_language": []
@@ -1415,9 +1577,9 @@
           "term": "海外反应搬运型",
           "type": "script_type",
           "platforms": [],
-          "note": "本轮观察 14 条",
-          "first_seen": "2026-12-18T13:37:49+08:00",
-          "strength": "high",
+          "note": "本轮观察 1 条",
+          "first_seen": "2026-12-18T14:19:46+08:00",
+          "strength": "medium",
           "stale": false
         },
         {
