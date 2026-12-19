@@ -34,6 +34,7 @@
    - 图片生成者侧：封面主体、标题净空、画面形式与配色的改进点；
    - 成片侧：剪辑节奏与镜头衔接的改进点。
    - 同时下发最新标准（do_more / avoid / prompt_suggestions）与活跃趋势；每条意见带落点与动作（keep / revise / add / cut），下一轮只改计划内条目。
+   - 写手侧结论在 digest 下发后，按 `references/feedback-loop.md` 第 7 节同步反哺 writing-studio 反馈闭环。
 
 ## 3. 样本 JSON 结构
 

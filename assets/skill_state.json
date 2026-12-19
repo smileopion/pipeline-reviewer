@@ -1,5 +1,5 @@
 {
-  "version": "1.4.19",
+  "version": "1.4.20",
   "policy": {
     "network_enabled": false,
     "require_checksum": true,
@@ -179,6 +179,17 @@
       "version": "1.4.19",
       "date": "2026-12-19",
       "change": "功能升级：新增逐条样本指标归因 attribution——写明可见指标口径、点赞/播放落档理由、可见驱动因素、该档对标条件（门槛+互动率目标+可复刻要素）与距上一档缺口及动作；partial / partial_plays / missing 三种部分数据模式分别标注口径，不估算缺失数值；手册补充指标归因口径与升级后多端同步流程（同步所有已部署本地电脑与云主机，逐端核验版本与校验和一致）；补 3 条归因回归用例，回归 45 例全绿。"
+    },
+    {
+      "version": "1.4.20",
+      "at": "2026-12-19T14:55:28+0800",
+      "actor": "self-update proposal",
+      "reason": "新增审核闭环后反哺 writing-studio 条款：digest 写手侧结论按 S+/S 共性与低量失分点反哺 writing-studio 反馈闭环，落运行时沉淀；其手册固化走自身受控通道；daily-data-cycle 交叉引用。",
+      "files": [
+        "references/feedback-loop.md",
+        "references/daily-data-cycle.md"
+      ],
+      "tests": "pass"
     }
   ]
 }
