@@ -146,6 +146,129 @@ def _map_gap_to_owner(blocker: str) -> str:
     return "writer"
 
 
+def _tier_bands(rubric: dict, category: str, mode: str) -> list[dict]:
+    """Threshold bands that anchored this sample's tier, in high-to-low order."""
+    if mode == "partial_plays":
+        return rubric["plays_tiers"]
+    cat = category if category in rubric["categories"] else "real"
+    return rubric["categories"][cat]["tiers"]
+
+
+def _goal_for_category(rubric: dict, report: dict, mode: str) -> str:
+    """Reusable conditions for the writer to reach this benchmark tier."""
+    category = report["category"]
+    category_label = report["category_label"]
+    tier = report["tier"]
+    bands = _tier_bands(rubric, category, mode)
+    current = next((b for b in bands if b["id"] == tier), None)
+    target = rubric["platforms"][report["platform"]]["engagement_target"]
+    threshold = f"≥ {current['min']}" if current else "按当前档位口径"
+    if mode == "partial_plays":
+        anchor_line = f"播放档位进入 {tier} 需播放量 {threshold}；"
+    elif mode == "missing":
+        anchor_line = "当前数据不足，先补全可见后台指标后再对照门槛。"
+    else:
+        anchor_line = f"{category_label} 进入 {tier} 需点赞 {threshold}；"
+    return (
+        f"对标条件（供写手复刻）：{anchor_line}互动率目标 ≥{target}%（{report['platform_label']}）。"
+        "内容要素：前 3 秒钩子点题、单一强选题、口语化有节奏、中段与结尾设互动引导；"
+        "分镜景别机位与衔接写清，可直接落地。"
+    )
+
+
+def _gap_to_next(rubric: dict, report: dict, mode: str) -> dict:
+    """What the sample still lacks to reach the next higher band, plus action."""
+    tier = report["tier"]
+    bands = _tier_bands(rubric, report["category"], mode)
+    order = [b["id"] for b in bands]
+    try:
+        idx = order.index(tier)
+    except ValueError:
+        idx = -1
+    if mode == "missing":
+        return {"next_tier": None, "shortfall": None,
+                "action": "先补全可见后台数据，再评估档位与改进动作。"}
+    if idx < 0 or idx == len(bands) - 1:
+        return {"next_tier": None, "shortfall": None,
+                "action": "已处当前类别最低档，需从开场钩子、选题强度与互动引导整体重做。"}
+    if idx == 0:
+        return {"next_tier": None, "shortfall": None,
+                "action": "已达爆款顶档，保持选题与表达节奏即可。"}
+    higher = bands[idx - 1]
+    metrics = report["metrics"]
+    likes = metrics.get("likes", 0)
+    plays = metrics.get("plays", 0)
+    if mode == "partial_plays":
+        shortfall = max(0, higher["min"] - plays)
+        anchor = "播放"
+        current = plays
+    else:
+        shortfall = max(0, higher["min"] - likes)
+        anchor = "点赞"
+        current = likes
+    action = report.get("suggestions") or ["对照上一档门槛强化完播与互动话题，冲击更高档位。"]
+    return {"next_tier": higher["id"], "shortfall": shortfall, "anchor": anchor,
+            "current": current, "next_threshold": higher["min"],
+            "action": action[0]}
+
+
+def _build_attribution(sample: dict, report: dict) -> dict:
+    """Explain why this benchmark sample sits at its likes/plays tier, and give
+    the writer a reachable benchmark condition. Values come only from visible
+    metrics; missing figures are not estimated."""
+    metrics = report["metrics"]
+    breakdown = report["breakdown"]
+    mode = breakdown.get("data_complete")
+    likes = metrics.get("likes", 0)
+    plays = metrics.get("plays", 0)
+    comments = metrics.get("comments", 0)
+    favorites = metrics.get("favorites", 0)
+    shares = metrics.get("shares", 0)
+    danmaku = metrics.get("danmaku", 0)
+
+    rubric = performance_engine.load_rubric()
+    mode_label = "missing" if mode is False else mode
+
+    metric_basis = (
+        f"可见指标（{report['platform_label']}）：点赞 {likes}、评论 {comments}、收藏 {favorites}、"
+        f"转发 {shares}、弹幕 {danmaku}、播放 {plays}；卡片层或详情页未公开的指标按 0 计，不估算。"
+    )
+
+    if mode is False:
+        band_reason = ["播放量与互动均未公开，数据不足，按最低档处理，当前无法判断真实点赞/播放水平。"]
+    elif mode == "partial":
+        band_reason = [
+            f"播放量平台未公开，按可见点赞 {likes} 落档：{report['category_label']} 点赞档位 "
+            f"{report['tier']}（{report['tier_label']}）；互动率未核算。"]
+    elif mode == "partial_plays":
+        band_reason = [
+            f"点赞在卡片层未公开，按可见播放 {plays} 落档：播放档位 {report['tier']}"
+            f"（{report['tier_label']}）；可见互动项计入互动率，不套用未公开点赞门槛。"]
+    else:
+        rate = breakdown.get("engagement_rate")
+        band_reason = [
+            f"点赞 {likes} 落入 {report['category_label']} 点赞档位 {report['tier']}；播放 {plays}，"
+            f"互动率 {rate}%；综合分按 0.6×点赞分 + 0.4×互动率分核算。"]
+
+    drivers: list[str] = []
+    if sample.get("script_type"):
+        drivers.append(f"脚本类型：{sample['script_type']}")
+    if sample.get("visual_note"):
+        drivers.append(f"镜头语言：{sample['visual_note']}")
+    if sample.get("notes"):
+        drivers.append(f"观察记录：{sample['notes']}")
+
+    return {
+        "data_mode": mode_label,
+        "metric_basis": metric_basis,
+        "band_reason": band_reason,
+        "driver_factors": drivers,
+        "benchmark_goal": _goal_for_category(rubric, report, mode_label),
+        "gap_to_next": _gap_to_next(rubric, report, mode_label),
+        "caveat": "真实流量还受账号权重、发布时间、素材质量与投流等脚本外因素影响；归因仅作对标参考，不替代人工最终判断。",
+    }
+
+
 def evaluate_sample(sample: dict) -> dict:
     platform = sample.get("platform", "generic")
     metrics = sample.get("metrics", {})
@@ -180,6 +303,7 @@ def evaluate_sample(sample: dict) -> dict:
         "composite": report["composite"],
         "metrics": report["metrics"],
         "engagement_rate": report["breakdown"].get("engagement_rate"),
+        "attribution": _build_attribution(sample, report),
         "owner_actions": buckets,
         "note": notes,
         "disclaimer": "样本为公开可见的他人视频数据，仅作对标参考；播放量在平台不公开时按 0 计，不臆造缺失数值。",

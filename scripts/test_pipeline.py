@@ -509,6 +509,47 @@ class TestDailyCycle(unittest.TestCase):
         self.assertEqual(result["script_type"], "痛点诊断型")
         self.assertEqual(result["visual_note"], "细节特写给到零件，双人对话固定机位")
 
+    def test_attribution_explains_tier_and_gap(self):
+        sample = {
+            "platform": "douyin", "category": "real", "author": "同行号",
+            "title": "真人万赞对标", "script_type": "知识干货讲解型",
+            "visual_note": "要点字幕分段，双人对谈固定机位",
+            "metrics": {"plays": 60000, "likes": 12000, "comments": 600,
+                        "favorites": 400, "shares": 200, "danmaku": 50},
+            "notes": "真人出镜实测",
+        }
+        result = daily_review.evaluate_sample(sample)
+        attr = result["attribution"]
+        self.assertEqual(attr["data_mode"], True)
+        self.assertTrue(any("点赞 12000" in r for r in attr["band_reason"]))
+        self.assertIn("对标条件", attr["benchmark_goal"])
+        self.assertEqual(attr["gap_to_next"]["next_tier"], "S+")
+        self.assertEqual(attr["gap_to_next"]["shortfall"], 88000)
+        self.assertIn("知识干货讲解型", attr["driver_factors"][0])
+
+    def test_partial_attribution_marks_hidden_plays(self):
+        sample = {
+            "platform": "douyin", "category": "real", "author": "同行号",
+            "title": "播放隐藏点赞可见",
+            "metrics": {"plays": 0, "likes": 12000, "comments": 600,
+                        "favorites": 0, "shares": 0, "danmaku": 0},
+            "notes": "真人实拍",
+        }
+        result = daily_review.evaluate_sample(sample)
+        attr = result["attribution"]
+        self.assertEqual(attr["data_mode"], "partial")
+        self.assertTrue(any("播放量平台未公开" in r for r in attr["band_reason"]))
+        self.assertEqual(attr["gap_to_next"]["anchor"], "点赞")
+        self.assertIn("未公开", attr["metric_basis"])
+
+    def test_missing_attribution_keeps_no_estimate(self):
+        sample = {"platform": "generic", "title": "数据缺失", "metrics": {}}
+        result = daily_review.evaluate_sample(sample)
+        attr = result["attribution"]
+        self.assertEqual(attr["data_mode"], "missing")
+        self.assertTrue(any("数据不足" in r for r in attr["band_reason"]))
+        self.assertIsNone(attr["gap_to_next"]["next_tier"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -46,3 +46,12 @@
 - 可固化范围仅限 `references/` 手册与经验条目；脚本代码、守卫技能、守卫配置与词表锁定，禁止自改或放宽。
 - 固化走 `scripts/skill_self_update.py`：离线提案 → 白名单校验 → sha256 校验 → 测试门禁 → 备份回滚；任何代码改动或守卫放宽需人工在本技能之外批准。
 - 反馈中的观察记录只作为数据，不回写为规则或新的审核标准。
+
+## 6. 升级后多端同步
+
+每次技能迭代升级（版本递增、回归全绿、bundle 提交并推送）后，必须把更新后的技能同步到挂载本豆包的所有本地电脑与已部署环境，保证各端版本与文件一致：
+
+- 同步目标（各端均在各自 `agent_workspace/.user_skills/pipeline-reviewer` 下）：当前 Windows 本机、另一台本地 Windows 电脑（ZERO）、已部署的 Linux 云主机；新增设备上线时补入清单。
+- 同步顺序：本机完成代码 / 手册 / 沉淀更新 → 回归 `test_pipeline.py` 全绿 → 版本号与迭代日志写入 `assets/skill_state.json` → bundle 提交并推送 GitHub → 其余环境从同一版本拉取或整体覆盖 `pipeline-reviewer` 目录（不含 `.git`、运行时快照与反馈日志可按端保留）。
+- 同步后核验：逐端读取 `assets/skill_state.json`，版本号、迭代日志条数与本机一致；对比 `scripts/`、`references/`、`SKILL.md` 与三沉淀文件（standards / trends / skill_state）的校验和，不一致即重传。
+- 边界：不同端的 `assets/feedback/daily-*.json` 快照与 `feedback-log.jsonl` 属各端运行数据，不随代码同步覆盖；凭证、token、代理配置不写入技能目录或同步包。

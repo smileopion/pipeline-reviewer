@@ -89,12 +89,13 @@ description: "视频全链路审核助手：把脚本、封面图、成片三个
 - 积累若干轮反馈后，`feedback_loop.py summarize` 聚合出 do_more / avoid / 最弱阶段 / 阶段分布，存入经验模式文件，供后续审核前读取。
 - 需要把经验固化为长期手册条目时，走 `scripts/skill_self_update.py`：离线提案 → 白名单校验 → sha256 校验 → 测试门禁 → 备份回滚。
 - 可固化范围仅限白名单内的 `references/` 手册、`assets/trends.json` 与经验条目；脚本代码、守卫技能、守卫配置与词表锁定，禁止自改或放宽。
+- 每次迭代升级回归全绿、版本递增并推送后，按 `references/feedback-loop.md` 第 6 节把技能同步到所有已部署本地电脑与云主机，逐端核验版本与文件校验和一致。
 
 ### 6. 每日对标与热梗刷新（定时闭环）
 
 样本来自前一晚浏览的**他人公开视频**（同行 / 竞品 / 热门公开作品），不是本人后台作品：
 
-1. `scripts/daily_review.py collect`：归集四平台公开样本，按类别定档，输出档位分布与写手 / 图片生成者 / 成片侧动作清单，快照归档到 `assets/feedback/`。
+1. `scripts/daily_review.py collect`：归集四平台公开样本，按类别定档，逐条生成指标归因（可见指标、落档理由、驱动因素、该档对标条件与距上一档差距），输出档位分布与写手 / 图片生成者 / 成片侧动作清单，快照归档到 `assets/feedback/`。
 2. 归纳高表现样本的 S 档共性条件，实时写入 `assets/standards.json`（do_more / avoid 分维度），可固化部分再反哺 `references/s-tier-conditions.md`。
 3. `scripts/daily_review.py refresh-trends`：更新当日热梗、热门形式、选题方向与话题标签到 `assets/trends.json`；超 24 小时未更新标记 stale，仅作参考。
 4. `scripts/daily_review.py digest`：下发最新对标结论、活跃趋势与现行标准，分别给写手（台词 / 分镜 / 钩子）与图片生成者（封面 / 标题 / 画面形式）返工意见。
