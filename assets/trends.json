@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-19T09:21:39+08:00",
+  "updated_at": "2026-12-19T10:24:54+08:00",
   "stale_hours": 24,
   "description": "每日从各平台热点/热梗/热门形式中沉淀的可复用趋势；供审核时给写手（台词、分镜、选题）与图片生成者（封面选题、画面形式）提意见。条目超过 stale_hours 未更新标记为 stale，不作为强建议。",
   "entry_schema": {
@@ -252,7 +252,7 @@
         "type": "meme",
         "platforms": [],
         "note": "同选题分集连载，结尾留反转/悬念钩子；只借连载节奏，不照搬具体剧情。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "high",
         "stale": false
       },
@@ -288,7 +288,7 @@
         "type": "meme",
         "platforms": [],
         "note": "BGM 情绪堆叠+歌词字幕同步，段落靠音乐情绪推进，主打回忆/独处/通勤学习场景；跨品类只借结构。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "high",
         "stale": false
       },
@@ -350,8 +350,8 @@
         "term": "版本前瞻爆料解析",
         "type": "meme",
         "platforms": [],
-        "note": "游戏版本前瞻、技能与爆料分镜拆解，对照演示画面穿插，信息密度高。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "note": "游戏版本前瞻、角色与爆料分镜拆解，对照演示画面穿插，信息密度高。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -360,7 +360,7 @@
         "type": "meme",
         "platforms": [],
         "note": "对影视/动漫/综艺/剧集名场面做拉片精讲、人物关系梳理与细节复盘，口播分段配素材画面。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -386,8 +386,8 @@
         "term": "观点立场开场直给",
         "type": "meme",
         "platforms": [],
-        "note": "职场、社会、生活议题以个人立场开场，真人或素材口播，观点分段，金句字幕强调。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "note": "数码、社会、生活议题以个人立场开场，真人或素材口播，观点分段，金句字幕强调。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -406,6 +406,33 @@
         "platforms": [],
         "note": "游戏玩家按奖金/任务规则组队或对战，赛制推进，对局切片+人物反应穿插。",
         "first_seen": "2026-12-19T09:21:39+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "一口气看完长切片",
+        "type": "meme",
+        "platforms": [],
+        "note": "长时间生存/剧情/案件切片连播，要点字幕分段，节奏紧凑不拖沓；借鉴长切片分段结构。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "剧本式角色社交挑战",
+        "type": "meme",
+        "platforms": [],
+        "note": "狼人杀/剧本杀规则实拍，角色分工字幕标注，反差包袱卡点，人物反应近景穿插；只借规则社交结构。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "音乐人声技巧拆解",
+        "type": "meme",
+        "platforms": [],
+        "note": "声乐/音乐老师对作品做声音、技巧、乐理解析，反应近景穿插作品片段，要点字幕分段。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -1496,7 +1523,7 @@
         "type": "topic",
         "platforms": [],
         "note": "AI 角色演绎情感冲突、悬疑、校园或异世界剧情，分集连载；AI 生成需在作者声明处标注。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "high",
         "stale": false
       },
@@ -1640,7 +1667,7 @@
         "type": "topic",
         "platforms": [],
         "note": "emo 歌单、回忆向串烧、纯音乐合集、歌手金曲翻唱，靠情绪共鸣带动收藏转发。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "high",
         "stale": false
       },
@@ -1712,7 +1739,7 @@
         "type": "topic",
         "platforms": [],
         "note": "对影视/动漫/剧集名场面做拉片精讲、人物关系梳理、反差吐槽或结局补全。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -1721,7 +1748,7 @@
         "type": "topic",
         "platforms": [],
         "note": "打工经历、求职就业、生活方式、社会议题的个人观点分享，立场开场金句收口。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -1740,6 +1767,24 @@
         "platforms": [],
         "note": "房产/历史/人文科普、数码产品测评，口播分段配案例与对照画面。",
         "first_seen": "2026-12-19T09:21:39+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "数码科技横评与科普",
+        "type": "topic",
+        "platforms": [],
+        "note": "手机/数码产品深度横评、科技趋势科普（如制造工艺、新硬件），口播分段配对照画面。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "游戏对局实况与角色解读",
+        "type": "topic",
+        "platforms": [],
+        "note": "排位/生存对局切片、角色 CP 与剧情解读、版本实况指挥、新游杂谈。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -3649,7 +3694,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "情感/冲突角色对话推进，分集留钩，正反打衔接。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "high",
         "stale": false
       },
@@ -3658,7 +3703,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "曲目切片+氛围画面，歌词字幕同步，BGM 情绪堆叠。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "high",
         "stale": false
       },
@@ -3667,7 +3712,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "口播+作品片段对应，反应近景，要点字幕强调，逐句/逐段推进。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -3676,8 +3721,8 @@
         "type": "script_type",
         "platforms": [],
         "note": "角色切片+拉片复盘/改写剧情，名场面卡点，情绪特写集中。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
-        "strength": "high",
+        "first_seen": "2026-12-19T10:24:54+08:00",
+        "strength": "medium",
         "stale": false
       },
       {
@@ -3685,7 +3730,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "对局切片+第一视角操作跟拍，高光卡点，反应近景穿插。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -3694,7 +3739,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "口播观点分段，标题要点字幕，案例/对照画面穿插，节奏稳。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -3721,7 +3766,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "技能/爆料/前瞻画面分镜拆解，要点字幕分段，对比演示穿插。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -3730,7 +3775,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "真人出镜或素材口播，立场开场，观点分段，金句字幕强调。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -3739,7 +3784,7 @@
         "type": "script_type",
         "platforms": [],
         "note": "规则/挑战场景实拍或切片，反差包袱卡点，人物反应近景，台词节奏紧凑。",
-        "first_seen": "2026-12-19T07:22:50+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -5385,8 +5430,8 @@
         "type": "visual_language",
         "platforms": [],
         "note": "角色对话正反打衔接，情绪近景突出神态，场景轻切。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
-        "strength": "high",
+        "first_seen": "2026-12-19T10:24:54+08:00",
+        "strength": "medium",
         "stale": false
       },
       {
@@ -5394,7 +5439,7 @@
         "type": "visual_language",
         "platforms": [],
         "note": "曲目切片配歌词字幕，段落随 BGM 情绪切换画面。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "high",
         "stale": false
       },
@@ -5412,7 +5457,7 @@
         "type": "visual_language",
         "platforms": [],
         "note": "操作高光卡点剪辑，要点字幕分段，反应近景穿插。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -5421,7 +5466,7 @@
         "type": "visual_language",
         "platforms": [],
         "note": "角色切片按叙事线剪辑，反差名场面卡点，情绪特写集中。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -5430,7 +5475,7 @@
         "type": "visual_language",
         "platforms": [],
         "note": "讲解口播为主，案例/对照画面穿插，要点字幕分段。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       },
@@ -5484,7 +5529,16 @@
         "type": "visual_language",
         "platforms": [],
         "note": "REACTION 反应近景与被评舞台/演唱片段交替剪辑，要点字幕强调。",
-        "first_seen": "2026-12-19T09:21:39+08:00",
+        "first_seen": "2026-12-19T10:24:54+08:00",
+        "strength": "medium",
+        "stale": false
+      },
+      {
+        "term": "长切片要点字幕分段",
+        "type": "visual_language",
+        "platforms": [],
+        "note": "长时间切片连播，要点字幕分段推进，避免平铺直叙，节奏紧凑。",
+        "first_seen": "2026-12-19T10:24:54+08:00",
         "strength": "medium",
         "stale": false
       }
@@ -5615,7 +5669,7 @@
           "type": "meme",
           "platforms": [],
           "note": "高表现样本多为合集第N集，结尾留钩。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "high",
           "stale": false
         },
@@ -5624,7 +5678,7 @@
           "type": "meme",
           "platforms": [],
           "note": "歌单/串烧/emo/回忆向/纯音乐/翻唱，收藏转发导向。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "high",
           "stale": false
         },
@@ -5641,8 +5695,8 @@
           "term": "观点立场开场直给",
           "type": "meme",
           "platforms": [],
-          "note": "职场/生活议题立场开场，金句收口。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "note": "数码/生活议题立场开场，金句收口。",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "medium",
           "stale": false
         },
@@ -5652,6 +5706,15 @@
           "platforms": [],
           "note": "演唱/舞台反应锐评与技巧拆解。",
           "first_seen": "2026-12-19T09:21:39+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "剧本式角色社交挑战",
+          "type": "meme",
+          "platforms": [],
+          "note": "狼人杀/剧本杀规则实拍，角色分工标注，反差包袱卡点。",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -6085,7 +6148,7 @@
           "type": "format",
           "platforms": [],
           "note": "拉片精讲、人物关系梳理、热点吐槽切片。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "medium",
           "stale": false
         },
@@ -6095,6 +6158,24 @@
           "platforms": [],
           "note": "玩家按任务/奖金规则组队对战，赛制推进。",
           "first_seen": "2026-12-19T09:21:39+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "对局实况与角色解读",
+          "type": "format",
+          "platforms": [],
+          "note": "对局切片、角色剧情/CP 解读、版本实况、新游杂谈。",
+          "first_seen": "2026-12-19T10:24:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "一口气看完长切片",
+          "type": "format",
+          "platforms": [],
+          "note": "生存/剧情/案件长切片连播，要点字幕分段。",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -6699,7 +6780,7 @@
           "type": "topic",
           "platforms": [],
           "note": "AI 漫剧情感/悬疑/校园分集。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "high",
           "stale": false
         },
@@ -6708,7 +6789,7 @@
           "type": "topic",
           "platforms": [],
           "note": "甜系/emo/民谣/串烧/纯音乐/翻唱。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "high",
           "stale": false
         },
@@ -6762,7 +6843,16 @@
           "type": "topic",
           "platforms": [],
           "note": "综艺舞台反应锐评与声音拆解教学。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "数码科技横评",
+          "type": "topic",
+          "platforms": [],
+          "note": "手机/数码产品深度横评与体验观点。",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -7624,7 +7714,7 @@
           "type": "script_type",
           "platforms": [],
           "note": "角色对话情感推进分集。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "high",
           "stale": false
         },
@@ -7633,7 +7723,7 @@
           "type": "script_type",
           "platforms": [],
           "note": "曲目切片情绪堆叠。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "high",
           "stale": false
         },
@@ -7669,7 +7759,16 @@
           "type": "script_type",
           "platforms": [],
           "note": "立场开场观点分段，金句字幕。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "知识干货讲解型",
+          "type": "script_type",
+          "platforms": [],
+          "note": "口播分段，要点字幕，案例画面穿插。",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "medium",
           "stale": false
         }
@@ -8099,7 +8198,7 @@
           "type": "visual_language",
           "platforms": [],
           "note": "歌词字幕随曲切换画面。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "high",
           "stale": false
         },
@@ -8126,7 +8225,16 @@
           "type": "visual_language",
           "platforms": [],
           "note": "反应近景与被评片段交替剪辑。",
-          "first_seen": "2026-12-19T09:21:39+08:00",
+          "first_seen": "2026-12-19T10:24:54+08:00",
+          "strength": "medium",
+          "stale": false
+        },
+        {
+          "term": "长切片要点字幕分段",
+          "type": "visual_language",
+          "platforms": [],
+          "note": "长切片连播，要点字幕分段推进。",
+          "first_seen": "2026-12-19T10:24:54+08:00",
           "strength": "medium",
           "stale": false
         }
